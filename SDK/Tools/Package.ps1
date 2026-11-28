@@ -82,7 +82,7 @@ if($Action -ceq 'Manifest'){
     foreach($role in @('sdk-source','contract-source','libraries-source','recovery-sources','tools','capabilities','qualification')){
         if(!$roles.Contains($role)){throw "SdkPackageMissingRole: $role"}
     }
-    $description['sdk_source']=@{repository='https://github.com/R4OSDev/r4os-sdk.git';commit=$source.commit;tree_sha256=(Get-R4SdkTreeDigest $SdkRoot $source.files);files=$source.files}
+    $description['sdk_source']=@{repository='https://github.com/R4OSDev/r4os-core.git';source_subdir='SDK';commit=$source.commit;tree_sha256=(Get-R4SdkTreeDigest $SdkRoot $source.files);files=$source.files}
     $description['resolved_sources']=$sets
     $description['assets']=$assets
     $description['qualification']='See the qualification asset. Tool preparation and cross-build do not imply Windows or hardware execution.'

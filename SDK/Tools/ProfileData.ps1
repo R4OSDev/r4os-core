@@ -122,10 +122,11 @@ function Read-R4SdkProfiles([string]$SdkRoot) {
     }
     foreach ($id in $components.repositories.Keys) {
         $source = $components.repositories[$id]
-        Assert-R4ProfileKeys $source @('repository', 'commit', 'version', 'files', 'archive_sha256', 'archive_url', 'zig_archive_url', 'archive_format', 'zig_hash', 'tree', 'source_subdir', 'provenance') "repositories.$id"
+        Assert-R4ProfileKeys $source @('repository', 'commit', 'version', 'files', 'archive_sha256', 'archive_url', 'zig_archive_url', 'archive_format', 'zig_hash', 'tree', 'source_subdir', 'git_tree', 'provenance') "repositories.$id"
         if ($source.repository -cnotmatch '^https://[^\s]+$' -or
             $source.commit -cnotmatch '^[0-9a-f]{40}$' -or
             $source.version -cnotmatch '^\d+\.\d+\.\d+$') { throw "SdkProfileInvalidSource: $id" }
+        if($source.Contains('git_tree') -and (!$source.Contains('source_subdir') -or $source.git_tree -cnotmatch '^[0-9a-f]{40}$')){throw "SdkProfileInvalidGitTree: $id"}
         if($source.Contains('source_subdir')){
             $relative=$source.source_subdir
             if(!$relative -or [IO.Path]::IsPathRooted($relative) -or $relative.Contains('\') -or

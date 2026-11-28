@@ -25,8 +25,8 @@
   },
   "repositories": {
     "contract": {
-      "repository": "https://github.com/R4OSDev/r4os-contract.git",
-      "commit": "4765256241aad23e4a75bbaa9656c787e17c43e0",
+      "repository": "https://github.com/R4OSDev/r4os-core.git",
+      "commit": "47e18ea9edc61dbe25a37f97e224cbf33d632eb2",
       "version": "0.64.105",
       "files": {
         "build.zig.zon": "5afa4f751d2f73abfbbddd8c345f04d3e670a39ef247d022f8f45a55c6b66d21",
@@ -40,7 +40,7 @@
         "API/LegacyProjection.json": "dfea92dc5967ca7594d3f1679bdce69440b01b5771826e6635e07e7e5f27bce7"
       },
       "zig_hash": "r4os_contract-0.64.105-ELhbYWdZdQEzJwvCPtVY8uFvjQJWGGbBt1-lKhpS_JyU",
-      "archive_url": "https://github.com/R4OSDev/r4os-contract/archive/4765256241aad23e4a75bbaa9656c787e17c43e0.tar.gz",
+      "archive_url": "https://github.com/R4OSDev/r4os-core/archive/4765256241aad23e4a75bbaa9656c787e17c43e0.tar.gz",
       "archive_format": "tar.gz",
       "tree": {
         "algorithm": "r4os-files-sha256-lf-v1",
@@ -138,7 +138,9 @@
           "build.zig",
           "build.zig.zon"
         ]
-      }
+      },
+      "source_subdir": "Contract",
+      "git_tree": "5fb4dad3169383968d5be0315678b1e52f9aa26d"
     },
     "libraries": {
       "repository": "https://github.com/R4OSDev/r4os-libraries.git",

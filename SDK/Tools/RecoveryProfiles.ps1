@@ -14,7 +14,7 @@ function Get-R4SdkRecoveryContext {
     if($DevelopmentProfile){$options.DevelopmentProfile=$DevelopmentProfile}
     $resolved=Resolve-R4SdkComponents @options
     $data=Read-R4SdkProfiles $sdk
-    if(!$Zig){$Zig=Join-Path ([IO.Path]::GetFullPath('../..',$sdk)) $(if($IsWindows){'DevKit/Toolchains/Zig/zig.exe'}else{'DevKit/Toolchains/Zig/zig'})}
+    if(!$Zig){$Zig=Join-Path ([IO.Path]::GetFullPath('../../..',$sdk)) $(if($IsWindows){'DevKit/Toolchains/Zig/zig.exe'}else{'DevKit/Toolchains/Zig/zig'})}
     $Zig=[IO.Path]::GetFullPath($Zig)
     $project=[IO.File]::ReadAllText((Join-Path $root 'Kernel/build.zig.zon'))
     $projection=$data.Components.repositories['recovery-contract']

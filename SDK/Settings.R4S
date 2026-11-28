@@ -4,12 +4,12 @@
 # ARTIFACTS_ROOT are relative to WORKSPACE_ROOT; ZIG_ROOT is relative to
 # DEVKIT_ROOT. Every value may instead be absolute. Do not wrap values in quotes.
 
-WORKSPACE_ROOT=../..
-REPOSITORIES_ROOT=..
+WORKSPACE_ROOT=../../..
+REPOSITORIES_ROOT=../..
 
-CONTRACT_ROOT=Contract
+CONTRACT_ROOT=Core/Contract
 LIBRARIES_ROOT=Libraries
-KERNEL_ROOT=Kernel
+KERNEL_ROOT=Core/Kernel
 DISTRIBUTION_ROOT=Distribution
 APPS_ROOT=Apps
 SERVICES_ROOT=Services

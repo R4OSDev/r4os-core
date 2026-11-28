@@ -45,16 +45,23 @@ function Get-R4SdkSourceState([string]$Root) {
         $top=@(& $git.Source -C $Root rev-parse --show-toplevel 2>$null)
         if($LASTEXITCODE -eq 0 -and $top.Count -eq 1){
             $prefix=(@(& $git.Source -C $Root rev-parse --show-prefix)-join '')
-            if($LASTEXITCODE -eq 0 -and !$prefix){
-                $Root=[IO.Path]::GetFullPath([string]$top[0])
+            $tracked=$false
+            if($prefix){
+                & $git.Source -C $Root ls-files --error-unmatch -- build.zig.zon *> $null
+                $tracked=$LASTEXITCODE -eq 0
+            }
+            if(!$prefix -or $tracked){
                 $commit=(@(& $git.Source -C $Root rev-parse HEAD)-join '').Trim()
                 if($LASTEXITCODE -ne 0){throw 'SdkSourceCannotReadCommit'}
-                $dirty=@(& $git.Source -C $Root status --porcelain --untracked-files=normal)
+                $treeSpec=if($prefix){'HEAD:'+$prefix.TrimEnd('/')}else{'HEAD^{tree}'}
+                $gitTree=(@(& $git.Source -C $Root rev-parse $treeSpec)-join '').Trim()
+                if($LASTEXITCODE -ne 0){throw 'SdkSourceCannotReadTree'}
+                $dirty=@(& $git.Source -C $Root status --porcelain --untracked-files=normal -- .)
                 if($LASTEXITCODE -ne 0){throw 'SdkSourceCannotReadStatus'}
-                $files=@(& $git.Source -C $Root -c core.quotepath=false ls-files --cached --others --exclude-standard)
+                $files=@(& $git.Source -C $Root -c core.quotepath=false ls-files --cached --others --exclude-standard -- .)
                 if($LASTEXITCODE -ne 0){throw 'SdkSourceCannotReadInputs'}
                 $files=@($files|Where-Object {Test-Path -LiteralPath (Join-Path $Root $_) -PathType Leaf})
-                return [ordered]@{kind='git';root=$Root;commit=$commit;dirty=($dirty.Count -ne 0);files=$files}
+                return [ordered]@{kind='git';root=$Root;commit=$commit;subdir=$prefix.TrimEnd('/');git_tree=$gitTree;dirty=($dirty.Count -ne 0);files=$files}
             }
         }
     }
@@ -75,7 +82,16 @@ function Get-R4SdkRepositoryBinding([string]$Id, [string]$Root, $Expected, [bool
     $files=if($Development -and $actual.kind -ceq 'git'){$actual.files}else{@($Expected.tree.files)}
     $digest=Get-R4SdkTreeDigest $actual.root $files
     $matches=($digest -ceq $Expected.tree.sha256)
-    if($actual.kind -ceq 'git' -and ($actual.commit -cne $Expected.commit -or $actual.dirty)){$matches=$false}
+    if($actual.kind -ceq 'git'){
+        if($Expected.Contains('git_tree')){
+            $matches=$matches -and $actual.subdir -ceq $Expected.source_subdir -and $actual.git_tree -ceq $Expected.git_tree
+        }elseif(!$Expected.Contains('source_subdir')){
+            $matches=$matches -and $actual.commit -ceq $Expected.commit
+        }else{
+            $matches=$matches -and $actual.subdir -ceq $Expected.source_subdir
+        }
+        if($actual.dirty){$matches=$false}
+    }
     if(!$Development -and !$matches){throw "SdkSourceIdentityMismatch: $Id"}
     return [ordered]@{id=$Id;root=$actual.root;kind=$actual.kind;commit=$actual.commit;dirty=$actual.dirty;
         expected_commit=$Expected.commit;tree_sha256=$digest;files=@($files);matches_sdk=$matches}
