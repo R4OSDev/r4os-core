@@ -1417,3 +1417,23 @@ service/R4D owners. Negotiate the whole optional pointer; the original656-byte
 driver prefix remains valid. Contract/API/AudioCapture.txt defines the wire
 and lifetime. CONTROLLED input is a fixture capability; shipped HDA/AC97
 backends expose no qualified ADC. Application migration remains separate.
+
+## Building the standalone SDK release
+
+Run the SDK project starter in this directory to build the SDK. The host
+locations of Zig, Rust, the platform contract and system libraries are set
+in Settings.R4S. Both release commands below use PowerShell 7 on Windows
+and Linux. Use absolute paths for the named inputs.
+
+```powershell
+./Tools/Build-HostExport.ps1 -OutputDirectory $tools -WorkDirectory $work -RustReleaseManifest $rustManifest
+./Tools/Build-Package.ps1 -OutputDirectory $release -LibrariesRoot $libraries -RecoveryRepository $recovery -HostToolsRoot $tools -RuntimeBundle $systemLibraries -RuntimeBundleSha256 $runtimeHash
+```
+
+Supply the Rust channel manifest from the configured compiler cache. The
+runtime bundle contains SystemLibraries/MANIFEST.json and its versioned R4L
+files. Use its digest from the approved input release. The exporter checks
+the selected provider manifests and all binary hashes, archives each source
+at the SDK-selected revision, and verifies the complete package from a
+fresh extraction. The output directory is published as one GitHub SDK
+release. External projects use the package instructions in README.txt.
