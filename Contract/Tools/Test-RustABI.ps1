@@ -2,7 +2,7 @@ param()
 $ErrorActionPreference = 'Stop'
 Set-StrictMode -Version 3.0
 $contract = [IO.Path]::GetFullPath((Join-Path $PSScriptRoot '..'))
-$workspace = [IO.Path]::GetFullPath((Join-Path $contract '../..'))
+$workspace = [IO.Path]::GetFullPath((Join-Path $contract '../../..'))
 $rustStarter = Join-Path $workspace 'DevKit/Setup/Rust.ps1'
 $zig = Join-Path $workspace ('DevKit/Toolchains/Zig/zig' + $(if ($IsWindows) { '.exe' } else { '' }))
 $temporary = if (Test-Path -LiteralPath $rustStarter) { Join-Path $workspace 'Temp/ContractRustABI' } else { Join-Path $contract 'Temp/ContractRustABI' }
