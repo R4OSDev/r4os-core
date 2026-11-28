@@ -39,7 +39,7 @@ function Source-Bytes([string]$Root,[string]$Relative){
     $info=[Diagnostics.ProcessStartInfo]::new();$info.FileName='git';$info.UseShellExecute=$false
     $info.RedirectStandardOutput=$true;$info.RedirectStandardError=$true
     if(!$canonicalCommits.ContainsKey($Root)){throw 'Source revision was not pinned.'}
-    foreach($arg in @('-C',$Root,'cat-file','--filters',($canonicalCommits[$Root]+':'+$Relative))){$info.ArgumentList.Add($arg)}
+    foreach($arg in @('-C',$Root,'cat-file','--filters',($canonicalCommits[$Root]+':./'+$Relative))){$info.ArgumentList.Add($arg)}
     $process=[Diagnostics.Process]::new();$process.StartInfo=$info;$bytes=[IO.MemoryStream]::new()
     try{
         if(!$process.Start()){throw 'Cannot read canonical source input.'}
@@ -63,7 +63,7 @@ function Source-Files([string]$Root,[string]$Directory){
 }
 function Source([string]$Root){
     $commit=(& git -C $Root rev-parse HEAD)-join '';if($LASTEXITCODE -ne 0){throw 'Missing source repository.'}
-    $dirty=@(& git -C $Root status --porcelain --untracked-files=normal);if($LASTEXITCODE -ne 0){throw 'Cannot inspect source repository.'}
+    $dirty=@(& git -C $Root status --porcelain --untracked-files=normal -- .);if($LASTEXITCODE -ne 0){throw 'Cannot inspect source repository.'}
     if(!$Technical -and $dirty.Count){throw "Clean source required: $Root"}
     return @{commit=$commit;dirty=($dirty.Count -ne 0)}
 }
