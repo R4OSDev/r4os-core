@@ -29,8 +29,10 @@ test "new generation has distinct identities and exact compact layouts in C and 
     try std.testing.expectEqual(@as(usize, 1424), @offsetOf(api.shared.R4XStartR4Sys, "directory_metadata_batch2"));
     try std.testing.expectEqual(@as(usize, 1408), @offsetOf(api.R4XStartR4Sys2, "file_metadata2"));
     try std.testing.expectEqual(@as(usize, 1416), @offsetOf(api.R4XStartR4Sys2, "directory_metadata_batch2"));
-    try std.testing.expectEqual(@as(usize, 1568), @sizeOf(api.shared.R4XStartR4Sys));
-    try std.testing.expectEqual(@as(usize, 1560), @sizeOf(api.R4XStartR4Sys2));
+    try std.testing.expectEqual(@as(usize, 1576), @sizeOf(api.shared.R4XStartR4Sys));
+    try std.testing.expectEqual(@as(usize, 1568), @sizeOf(api.R4XStartR4Sys2));
+    try std.testing.expectEqual(@as(usize, 1568), @offsetOf(api.shared.R4XStartR4Sys, "storage_activity"));
+    try std.testing.expectEqual(@as(usize, 1560), @offsetOf(api.R4XStartR4Sys2, "storage_activity"));
     try std.testing.expectEqual(@as(usize, 1560), @offsetOf(api.shared.R4XStartR4Sys, "service_endpoint_client"));
     try std.testing.expectEqual(@as(usize, 1552), @offsetOf(api.R4XStartR4Sys2, "service_endpoint_client"));
     try std.testing.expectEqual(@as(usize, 240), @sizeOf(api.R4XStartR4Audio2));
@@ -96,7 +98,8 @@ test "technical generation2 retains exact typed live slots and bounds the real s
         try std.testing.expectEqual(@alignOf(pair[0]), @alignOf(pair[1]));
         inline for (std.meta.fields(pair[0])) |field| try std.testing.expectEqual(@offsetOf(pair[0], field.name), @offsetOf(pair[1], field.name));
     }
-    try std.testing.expectEqual(@as(usize, 680), @sizeOf(api.DriverApi2));
+    try std.testing.expectEqual(@as(usize, 688), @sizeOf(api.DriverApi2));
+    try std.testing.expectEqual(@as(usize, 680), @offsetOf(api.DriverApi2, "net_publish_media"));
     try std.testing.expectEqual(@as(usize, 672), @offsetOf(api.DriverApi2, "irq_rearm"));
     try std.testing.expectEqual(@as(usize, 656), @offsetOf(api.DriverApi2, "register_audio_capture_backend"));
     try std.testing.expectEqual(@as(usize, 664), @offsetOf(api.DriverApi2, "audio_output_progress"));
