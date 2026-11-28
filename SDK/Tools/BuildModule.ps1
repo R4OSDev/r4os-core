@@ -53,14 +53,16 @@ if($isRust -and !$hostTests){
 if($isRust -and !@($forward|Where-Object {!$_.StartsWith('-') -and $_ -cne 'install'}).Count){
     throw 'Select an explicit owner test target with -Dhost-tests=true.'
 }
-$forkPaths=@($sdkPath,$context.contract_root,$context.libraries_root)
+. (Join-Path $PSScriptRoot 'LocalProject.ps1')
+$buildFile=Get-R4SdkOwnerBuildFile $modulePath $sdkPath (Join-Path $devkitPath '.Cache/ZigOwners')
+$forkPaths=@($context.contract_root,$context.libraries_root)
 foreach($path in $forkPaths){if(!(Test-Path -LiteralPath (Join-Path $path 'build.zig.zon') -PathType Leaf)){throw "Repository not found: $path"}}
 if(!(Test-Path -LiteralPath $zigPath -PathType Leaf)){throw "Zig not found: $zigPath"}
 [IO.Directory]::CreateDirectory($artifactPath)|Out-Null
 $forks=@($forkPaths|ForEach-Object {'--fork='+$_})
 Push-Location $modulePath
 try {
-    & $zigPath build --prefix $artifactPath @forks @forward
+    & $zigPath build --build-file $buildFile ("-Dr4os-owner-root="+$modulePath) --prefix $artifactPath @forks @forward
     $buildCode=$LASTEXITCODE
 } finally {Pop-Location}
 exit $buildCode

@@ -144,15 +144,15 @@
     },
     "libraries": {
       "repository": "https://github.com/R4OSDev/r4os-libraries.git",
-      "commit": "57137624f1f2951ef28f454bc48cbc990d322742",
-      "version": "0.64.77",
+      "commit": "7ae9d945c857ab5ea09a5557b13da16d8225d234",
+      "version": "0.64.78",
       "files": {
         "build.zig.zon": "f2a26462ea160b77b8392a279034a1644d277c38675b7da1e662bfa57ab655e3",
         "Shared/Rust/Cargo.toml": "431c38bac8b28467b0dad7842d1626397bb061eeb94f54f604276dc81036aec4"
       },
       "tree": {
         "algorithm": "r4os-files-sha256-lf-v1",
-        "sha256": "a07a806cfc95c7290d3dd7480f5097e344a4d7300b616a61d62f1cf7fc1582f8",
+        "sha256": "c2e75209d74a92879d7c63addba87e03b41db29045bb6528bddcbec93818b801",
         "files": [
           ".gitattributes",
           ".gitignore",
@@ -2611,8 +2611,8 @@
           "consumer_oracles.zig"
         ]
       },
-      "zig_hash": "r4os_libraries-0.64.77-dH4fNcjUewNNHtU6yMo4v8WsgJ61A87u74qMVKhvRPrK",
-      "archive_url": "https://github.com/R4OSDev/r4os-libraries/archive/57137624f1f2951ef28f454bc48cbc990d322742.tar.gz",
+      "zig_hash": "r4os_libraries-0.64.78-dH4fNX3KewObs7b21MDta_6Xi-AJT7Yp2PqErDj6mcEc",
+      "archive_url": "https://github.com/R4OSDev/r4os-libraries/archive/7ae9d945c857ab5ea09a5557b13da16d8225d234.tar.gz",
       "archive_format": "tar.gz"
     },
     "recovery-contract": {
@@ -2718,7 +2718,7 @@
           "Tools/Test-RustABI.ps1"
         ]
       },
-      "zig_archive_url": "https://github.com/R4OSDev/r4os-contract/archive/0f93f6ca116ca920ada8cf23fbb79545cfce063e.tar.gz",
+      "zig_archive_url": "https://github.com/R4OSDev/r4os-core/archive/0f93f6ca116ca920ada8cf23fbb79545cfce063e.tar.gz",
       "zig_hash": "r4os_contract-0.64.95-ELhbYVq0cgEor7-mlk1ijxAPGzAGjbQoCSCOHZrdLUEa",
       "provenance": {
         "version": "0.64.95",

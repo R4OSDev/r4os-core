@@ -5,8 +5,7 @@
     .minimum_zig_version = "0.16.0",
     .dependencies = .{
         .r4os_sdk = .{
-            .url = "{SdkUrl}",
-            .hash = "{SdkHash}",
+            .path = "{SdkRelativePath}",
         },
     },
     .paths = .{

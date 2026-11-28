@@ -34,6 +34,8 @@ function Assert-R4SdkBuildArguments($Context, [string[]]$Arguments) {
     $allowedModes=if($Context.Contains('resolved') -and $Context.resolved.build.role -ceq 'host'){$Context.data.Build.codegen.host.allowed_optimize_modes}else{$Context.data.Build.codegen.module.allowed_optimize_modes}
     foreach($argument in $Arguments){
         if($argument.StartsWith('--fork',[StringComparison]::Ordinal) -or
+           $argument.StartsWith('--build-file',[StringComparison]::Ordinal) -or
+           $argument.StartsWith('-Dr4os-owner-root',[StringComparison]::Ordinal) -or
            $argument.StartsWith('-Dr4os-sdk',[StringComparison]::Ordinal) -or
            $argument.StartsWith('-Dr4os-r4xbuilder',[StringComparison]::Ordinal) -or
            $argument.StartsWith('-Dr4os-r4l-contract-gen',[StringComparison]::Ordinal)){
