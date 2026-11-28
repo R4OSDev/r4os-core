@@ -26,7 +26,7 @@
   "repositories": {
     "contract": {
       "repository": "https://github.com/R4OSDev/r4os-core.git",
-      "commit": "0e2462f33618b422e3495b6ab66ee734e59d94ac",
+      "commit": "85df3458d95d0a183ec03f02150b6ecf0f81074b",
       "version": "0.64.105",
       "files": {
         "build.zig.zon": "5afa4f751d2f73abfbbddd8c345f04d3e670a39ef247d022f8f45a55c6b66d21",
@@ -39,12 +39,12 @@
         "API/Generation2.baseline.json": "ec16b7e880589e88162040eb55cfac946508cfc79bd7e2e33981d08a76360f35",
         "API/LegacyProjection.json": "dfea92dc5967ca7594d3f1679bdce69440b01b5771826e6635e07e7e5f27bce7"
       },
-      "zig_hash": "r4os_contract-0.64.105-ELhbYZtadQEf6JjWUMRpObGn1qFj2MSOfODDFr6mywJV",
+      "zig_hash": "r4os_contract-0.64.105-ELhbYZ5adQH0Wv7j07vVGxGlXdQT35dSAe-w1v_cSkvd",
       "archive_url": "https://github.com/R4OSDev/r4os-core/releases/download/v0.64.246/R4OS-Contract-0.64.105-source.tar.gz",
       "archive_format": "tar.gz",
       "tree": {
         "algorithm": "r4os-files-sha256-lf-v1",
-        "sha256": "cad6d4cbd8a6a55ef6dfd4c40a1cf99dfd5960fca789f6e51e011dea11316de9",
+        "sha256": "4d600effb1843252175c4c0d03788f3b18fcf605bbde93564a7d91874ae08ce2",
         "files": [
           ".gitattributes",
           ".gitignore",
@@ -140,7 +140,7 @@
         ]
       },
       "source_subdir": "Contract",
-      "git_tree": "af69276dd7b8f89ba28e644685239654086bd53c"
+      "git_tree": "59b59ee0d69c00cb425285914497afc18b850357"
     },
     "libraries": {
       "repository": "https://github.com/R4OSDev/r4os-libraries.git",

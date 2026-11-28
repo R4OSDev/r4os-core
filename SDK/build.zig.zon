@@ -13,7 +13,7 @@
         // checkout from Settings.R4S and provide it as a local Zig fork.
         .r4os_contract = .{
             .url = "https://github.com/R4OSDev/r4os-core/releases/download/v0.64.246/R4OS-Contract-0.64.105-source.tar.gz",
-            .hash = "r4os_contract-0.64.105-ELhbYZtadQEf6JjWUMRpObGn1qFj2MSOfODDFr6mywJV",
+            .hash = "r4os_contract-0.64.105-ELhbYZ5adQH0Wv7j07vVGxGlXdQT35dSAe-w1v_cSkvd",
         },
     },
     .paths = .{
