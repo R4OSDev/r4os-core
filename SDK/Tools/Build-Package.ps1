@@ -109,7 +109,7 @@ try {
     $checksums = @(Get-ChildItem -LiteralPath $payload -File | Sort-Object Name | ForEach-Object { (Digest $_.FullName)+'  '+$_.Name })
     [IO.File]::WriteAllLines((Join-Path $payload 'SHA256SUMS.txt'), [string[]]$checksums, [Text.UTF8Encoding]::new($false))
     [IO.Directory]::Move($payload, $destination)
-    Write-Host "SDK $version: $destination"
+    Write-Host "SDK ${version}: $destination"
 } finally {
     if (Test-Path -LiteralPath $temp) { Remove-Item -LiteralPath $temp -Force -Recurse }
 }
