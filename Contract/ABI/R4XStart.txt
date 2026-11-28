@@ -1,0 +1,218 @@
+﻿R4XStart ABI
+===========
+
+Rolle
+-----
+
+Diese Datei beschreibt den aktiven Generation2-Startvertrag. Historische
+Generation1-Records sind nur Vergleichs- und Ablehnungsdaten; seit dem
+Cutover0.90.89 stellt kein normaler oder Recovery-Kernel ihren Einstieg bereit.
+Generation2 verwendet
+R4XStart2:2, den wirklichen120-Byte-R4XStartContext2 und Query2:2 fuer
+eingebaute Plattformgruppen. Normativ sind ABI/R4M0.txt, API/Generation2.json
+und die daraus erzeugten Bindings unter Generated/Generation2/. Fachliche
+Runtime-R4L-Revisionen sind davon unabhaengig. Das normale SDK-App2-Startup
+validiert alle geordneten Manifestimports einschliesslich optionaler Libraries;
+es formt keinen alten Kontext oder eine alte Gruppentabelle.
+
+R4OS-CONTRACT-GENERATED:BEGIN R4XSTART
+Dieser Block wird aus ApiContract.json erzeugt und darf nicht von Hand geaendert werden.
+
+Konstanten
+----------
+
+    R4XSTART_MAGIC        = 0x32583452
+    R4XSTART_ABI_MAJOR    = 2
+    R4XSTART_ABI_MINOR    = 0
+    R4XSTART_CONTEXT_SIZE = 120
+    R4XSTART_IMPORT_SIZE  = 40
+
+R4XStartContext2
+----------------
+
+Offset  Typ  Feld
+0       u32  magic
+4       u16  abi_major
+6       u16  abi_minor
+8       u32  size
+12      u32  flags
+16      u64  instance_id
+24      u32  app_class
+28      u32  reserved0
+32      u64  program_path
+40      u64  args
+48      u64  args_len
+56      u64  imports
+64      u32  import_count
+68      u32  reserved1
+72      u64  reserved_memory0
+80      u64  reserved_memory1
+88      u64  exit
+96      u64  should_close
+104     u64  yield
+112     u64  reserved2
+
+Groesse: 120 Byte
+
+R4XStartImport
+--------------
+
+Offset  Typ  Feld
+0       u32  group_id
+4       u32  min_version
+8       u32  resolved_version
+12      u32  flags
+16      u64  module_name
+24      u64  symbol_name
+32      u64  table
+
+Groesse: 40 Byte
+
+Gruppen-IDs
+-----------
+
+    1 = R4SYS
+    2 = R4DESK
+    3 = R4DRAW
+    4 = R4NET
+    5 = R4AUDIO
+    6 = R4DEV
+
+App-Profile
+-----------
+
+    console -> app.class=console, required-mask=0x2, optional-mask=0x7C
+    desktop -> app.class=gui, required-mask=0xE, optional-mask=0x70
+    service -> app.class=service, required-mask=0x2, optional-mask=0x7C
+
+Gruppentabellen
+---------------
+
+    R4XSTART_R4SYS_VERSION = 6
+    R4XSTART_R4SYS_SIZE    = 1568
+    R4XSTART_R4DESK_VERSION = 1
+    R4XSTART_R4DESK_SIZE    = 632
+    R4XSTART_R4DRAW_VERSION = 2
+    R4XSTART_R4DRAW_SIZE    = 920
+    R4XSTART_R4NET_VERSION = 1
+    R4XSTART_R4NET_SIZE    = 304
+    R4XSTART_R4AUDIO_VERSION = 2
+    R4XSTART_R4AUDIO_SIZE    = 240
+    R4XSTART_R4DEV_VERSION = 2
+    R4XSTART_R4DEV_SIZE    = 752
+
+Diese Zahlen beschreiben die aktuellen Provider-Tabellen. Die gleichnamigen
+generierten SDK-Importkonstanten bezeichnen den unterstuetzten Mindestprefix
+und koennen kleiner/aelter bleiben. Optionale angehaengte Felder werden nach
+der tatsaechlich gelieferten Tabellengroesse mit hasFn geprueft.
+
+Die sechs eingebauten Platform APIs beginnen jeweils mit magic, abi_version, size und flags;
+danach folgen die im Schema definierten 8-Byte-Slots. Externe Runtime-R4Ls
+besitzen libraryeigene Vertraege und werden hier nicht zentral registriert.
+
+R4OS-CONTRACT-GENERATED:END R4XSTART
+
+group_id=0 kennzeichnet seit 0.64.2 ein benanntes externes Interface. In
+diesem Fall identifizieren module_name und symbol_name den Export,
+min_version/resolved_version enthalten die angeforderte und gelieferte
+Revision, flags enthaelt nicht group_interface und table zeigt direkt auf den
+geladenen Export. Das 40-Byte-Layout bleibt unveraendert.
+
+Nur die sechs eingebauten Platform-API-Provider R4SYS, R4DESK, R4DRAW,
+R4NET, R4AUDIO und R4DEV werden anhand ihres Namens einer festen ID und einer
+Kernel-Gruppentabelle zugeordnet. Andere Libraries erhalten keine
+Gruppen-ID; ihre Interfaces werden ausschliesslich als benannte Importe mit
+group_id=0 transportiert.
+
+Der Kontextvalidator verlangt die aktuelle Magic, ABI-Major 2 und mindestens
+die im generierten Block angegebene Kontextgroesse. Ein groesserer Minorwert
+bleibt zulaessig, solange der bekannte Mindestteil vorhanden ist. Alle Offsets
+gelten fuer x86_64.
+
+GUI-Ereignisse
+---------------
+
+`GuiEvent.kind` verwendet die append-only Werte `none=0`, `close=1`,
+`resize=2`, `mouse_down=3`, `mouse_up=4`, `mouse_move=5`, `key_down=6`,
+`font_changed=7`, `focus_gained=8`, `focus_lost=9`,
+`physical_key_down=10`, `physical_key_up=11` und `physical_key_reset=12`.
+Die beiden Fokuswerte werden beim Wechsel des aktiven gehosteten GUI-Fensters
+an die betroffenen Programminstanzen gestellt. Physische Tasteneintraege
+tragen in `key` die layoutunabhaengige USB-HID-Keyboard-Page-Usage, in
+`modifiers` den seitenspezifischen Zustand und bei einem Reset den Wert 0.
+Das bestehende 40-Byte-Layout von `GuiEvent` bleibt dabei unveraendert;
+unbekannte kuenftige Werte muessen von Verbrauchern ignoriert werden.
+
+Stabilitaet
+-----------
+
+- Vorhandene Felder bleiben an ihrem Offset.
+- Neue Funktionen werden nur am Ende angefuegt.
+- Ein Consumer prueft zuerst, ob size das Feld abdeckt, und dann den
+  Funktionszeiger.
+- hasFn("feld") ist die normale SDK-Pruefung.
+- Ein reservierter Slot ist kein Funktionsfeld und wird nicht mit hasFn
+  abgefragt.
+- reserved2 im aktuellen Kontext liegt bei Offset112 und ist0.
+- Reservierte Gruppenslots bleiben0; ihre aktuellen Offsets stammen aus
+  den erzeugten Generation2-Tabellen, nicht aus alten Tabellenpraefixen.
+- Alle weiteren reserved-Felder bleiben0.
+
+Start- und Importvertrag
+------------------------
+
+Ein gueltiges R4X besitzt:
+
+- R4M0 ModuleKind R4X;
+- Export R4XStart2 Version2;
+- Metadaten r4x.start=r4xstart2, r4x.entry=R4XStart2,
+  r4x.start_abi=2 und r4x.context=R4XStartContext2;
+- Import R4SYS:Query2:2;
+- alle zusaetzlichen Plattform- oder benannten Imports aus module.R4MF.
+
+Ein benannter Import wie EXTMATH:API_V1:1 erscheint mit group_id=0 und mit
+allen Namen, Versionen und dem Providerpointer im Startkontext. group_id=0 ist
+kein Fehlerzustand. Seine Interfaceheader-Regeln stehen in R4LInterface.txt.
+
+Fehlende, unbekannte, doppelte oder widerspruechliche Startmetadaten werden
+als generisch ungueltiger Startvertrag abgelehnt.
+
+SDK-Nutzung
+-----------
+
+Zig:
+
+    pub fn r4_app_main(app: *r4os.App2) i32 {
+        app.system().println("Hallo");
+        return 0;
+    }
+
+C:
+
+    int32_t r4_app_main(R4App2 *app);
+
+Die aktuellen SDK-Startups exportieren R4XStart2, validieren den wirklichen
+Generation2-Kontext und alle geordneten Manifestimports und rufen r4_app_main
+mit einem aufruflokalen App2-Objekt auf. C bindet r4os/app2.h ein. Rust
+verwendet r4os_sdk::app2!(main) mit App2. Direkter R4XStart2-Zugriff bleibt
+eine ausdrueckliche Low-Level-ABI. Alte128-Byte-Kontexte werden nicht erzeugt.
+
+Generierte Pakete und Pruefung
+------------------------------
+
+    Generated/Generation2/Zig/abi.zig
+    Generated/Generation2/C/include/r4os/generation2.h
+    Generated/Generation2/Rust/generation2.rs
+    Generated/Conformance/
+
+Generated/SDK und Generated/Kernel enthalten zusaetzlich erhaltene gemeinsame
+Records sowie ausdruecklich historische Drahtdefinitionen; dies fuehrt keinen
+zweiten Start-/Query-Anbieter ein.
+
+`zig build check` prueft Vertragsblock und Pakete bytegenau;
+`zig build test` kompiliert die Zig-/C-Projektionen.
+
+A service start context with r4xstart_flag_endpoint_stop_wake can wait on its
+own endpoint until a request, cooperative process close, or application deadline.
+The close flag is published before wakeup and is checked during wait admission.
+Providers without the bit use the finite SDK stop interval.

@@ -1,0 +1,107 @@
+﻿R4LQuery ABI
+===========
+
+Rolle
+-----
+
+Query2 Revision2 ist die technische Identitaet fuer Platform-API-Importe und
+Runtime-R4Ls. Platform APIs werden so importiert:
+
+    <GRUPPE>:Query2:2
+
+Der Kernel stellt die sechs Query2-Provider eingebaut bereit; sie besitzen
+keine R4L-Datei. Eine Runtime-R4L verwendet group=0 und exportiert ihren
+eigenen Query2-Deskriptor. Dieser hat exakt24 Byte, Revision2 und reserved=0.
+Ein alter32-Byte-Query-Deskriptor wird auch mit umbenanntem Export abgewiesen.
+Die alte kernel_bridge-Auswahl ist kein aktiver Anbieterpfad.
+Fachliche Exporte wie API_V1, ihre Revisionen und32-Byte-Interfaceheader
+bleiben davon unabhaengig. Query2 ist Identitaetsmetadatum, keine Funktionstabelle.
+
+R4OS-CONTRACT-GENERATED:BEGIN R4LQUERY
+Dieser Block wird aus ApiContract.json erzeugt und darf nicht von Hand geaendert werden.
+
+R4LQuery2
+---------
+
+Offset  Typ  Feld
+0       u32  magic
+4       u32  abi_version
+8       u32  size
+12      u32  group
+16      u64  reserved
+
+Groesse: 24 Byte
+
+Magic: 0x324C3452
+Version: 2
+Pointergroesse: 8
+Entry: Query2:2
+
+Gruppen-IDs
+-----------
+
+    1 = R4SYS (kernel_table)
+    2 = R4DESK (kernel_table)
+    3 = R4DRAW (kernel_table)
+    4 = R4NET (kernel_table)
+    5 = R4AUDIO (kernel_table)
+    6 = R4DEV (kernel_table)
+
+Diese Gruppen-IDs identifizieren eingebaute Platform APIs und keine R4L-Dateien.
+Externe Runtime-R4Ls besitzen eigene, versionierte Funktionstabellen und werden hier nicht zentral registriert.
+
+R4OS-CONTRACT-GENERATED:END R4LQUERY
+
+Query-Vertrag
+-------------
+
+- Eine Platform API ist ein eingebauter Kernel-Provider und kein R4M0-Modul.
+  Der Provider exportiert seine statische Query-Identitaet direkt aus dem
+  Kernel.
+- Eine Runtime-R4L ist ein R4M0-Modul mit ModuleKind R4L. Ihr module.R4MF
+  exportiert Query2 Version2 und nennt den fachlichen CONTRACT.
+- Magic, Version, Groesse, Gruppe und Pointergroesse muessen passen.
+- Der aktuelle24-Byte-Record besitzt reserved=0 und kein kernel_bridge-Feld.
+  Die alte Bridge gehoert ausschliesslich zu historischen Drahtdefinitionen.
+- Der Loader ordnet die sechs eingebauten Provider ueber ihre feste
+  Gruppen-ID der jeweiligen R4XStart-Tabelle zu.
+- Benannte Runtime-R4Ls verwenden group=0; Anwendungen importieren ihre
+  libraryeigene Funktionstabelle direkt mit
+  `<MODUL>:<INTERFACE>:<REVISION>`.
+- Es existiert kein direkt importierbarer interner Kernelzugang. Platform
+  APIs werden ueber ihren oeffentlichen Namen als Query2:2 importiert.
+  Query:1 bezeichnet ausschliesslich den stillgelegten historischen Vertrag.
+- Neue optionale Libraries verwenden group=0 und keine zentrale Gruppen-ID.
+
+Beispiel
+--------
+
+    IMPORT=R4SYS:Query2:2
+    IMPORT=EXAMPLE:API_V1:1
+
+Die Importliste eines Projekts steht ausschliesslich in module.R4MF.
+
+Generation 2
+------------
+
+Der getrennte Export Query2:2 besitzt R4LQuery2: magic=0x324C3452,
+abi_version=2, size=24, group an Offset 12 und reserved:u64 an Offset 16.
+reserved bleibt 0; ein kernel_bridge-Feld existiert in diesem Record nicht.
+Die kanonischen Ableitungsregeln stehen in API/Generation2.json. Die daraus
+generierten Zig-/C-/Rust-Typen unter Generated/Generation2 sind verbindlich.
+
+Eine aktuelle Runtime-R4L verwendet group=0 und ausschliesslich Query2:2
+als technische Identitaet. Der Cutover0.90.89 hat den alten Plattformpfad
+stillgelegt; das normale SDK erzeugt seit0.90.90 keinen parallelen alten
+Anbieter. Fachliche Interfaces behalten ihre eigenen Exportnamen/Revisionen.
+Der Loader prueft vor der Veroeffentlichung Revision, Magic, Headergroesse,
+Abschnittsgrenze, Ausrichtung, Gruppe und reserved. Query2:1 und ein alter
+32-Byte-Query unter dem neuen Namen sind ungueltig. Der Exportresolver selbst
+behaelt seine Mindestversionssemantik fuer unabhaengige fachliche Interfaces.
+
+Ein R4X mit R4XStart2:2 verwendet Platformimporte <GRUPPE>:Query2:2. Der
+Loader liefert ausschliesslich die kompakte neue Funktionstabelle. Die Query
+selbst bleibt Metadatum. Benannte Runtime-R4L-Imports werden mit demselben
+exakten Modulslot und derselben Generation wie bisher bis zum physischen
+Ende aller gebundenen Programmtasks gehalten. Es gibt keinen neuen privaten
+Bridgezeiger und keinen zweiten Ressourcenbesitzer.

@@ -1,0 +1,18 @@
+# Build-Artefakte
+/.zig-cache/
+/zig-out/
+/zig-pkg/
+/Generated/SDK/Rust/target/
+/Generated/Conformance/Rust/target/
+/Tests/RustInterop/target/
+/Temp/
+
+# OS- und Editor-Muell
+Thumbs.db
+.DS_Store
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*~

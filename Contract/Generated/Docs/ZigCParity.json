@@ -1,0 +1,4825 @@
+{
+  "schema_version": 1,
+  "source": "API/ApiContract.json",
+  "source_schema_version": 12,
+  "source_baseline_id": "canonical-generation2-0.64.95",
+  "summary": {
+    "group_function_signatures": 533,
+    "sdk_operation_contracts": 0,
+    "parity_entries": 533,
+    "cross_language_fixtures": 1
+  },
+  "signature_parity": [
+    {
+      "id": "R4SYS.write",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.write",
+      "c_contract": "R4SysFWriteFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.putc",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.putc",
+      "c_contract": "R4SysFPutcFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.sleep_ticks",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.sleep_ticks",
+      "c_contract": "R4SysFSleepTicksFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.ticks",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.ticks",
+      "c_contract": "R4SysFTicksFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.env_get",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.env_get",
+      "c_contract": "R4SysFEnvGetFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.dir_entry",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.dir_entry",
+      "c_contract": "R4SysFDirEntryFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.program_should_close",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.program_should_close",
+      "c_contract": "R4SysFProgramShouldCloseFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.program_class",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.program_class",
+      "c_contract": "R4SysFProgramClassFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.program_instance",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.program_instance",
+      "c_contract": "R4SysFProgramInstanceFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.service_status",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.service_status",
+      "c_contract": "R4SysFServiceStatusFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.service_open",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.service_open",
+      "c_contract": "R4SysFServiceOpenFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.service_close",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.service_close",
+      "c_contract": "R4SysFServiceCloseFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.service_call",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.service_call",
+      "c_contract": "R4SysFServiceCallFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.service_endpoint_register",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.service_endpoint_register",
+      "c_contract": "R4SysFServiceEndpointRegisterFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.service_endpoint_unregister",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.service_endpoint_unregister",
+      "c_contract": "R4SysFServiceEndpointUnregisterFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.service_endpoint_poll",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.service_endpoint_poll",
+      "c_contract": "R4SysFServiceEndpointPollFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.service_endpoint_recv",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.service_endpoint_recv",
+      "c_contract": "R4SysFServiceEndpointRecvFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.service_endpoint_reply",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.service_endpoint_reply",
+      "c_contract": "R4SysFServiceEndpointReplyFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.service_detail_by_name",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.service_detail_by_name",
+      "c_contract": "R4SysFServiceDetailByNameFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.service_start",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.service_start",
+      "c_contract": "R4SysFServiceStartFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.service_stop",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.service_stop",
+      "c_contract": "R4SysFServiceStopFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.service_restart",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.service_restart",
+      "c_contract": "R4SysFServiceRestartFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.service_install",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.service_install",
+      "c_contract": "R4SysFServiceInstallFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.service_remove",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.service_remove",
+      "c_contract": "R4SysFServiceRemoveFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.vm_reserve",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.vm_reserve",
+      "c_contract": "R4SysFVmReserveFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.vm_commit",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.vm_commit",
+      "c_contract": "R4SysFVmCommitFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.vm_decommit",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.vm_decommit",
+      "c_contract": "R4SysFVmDecommitFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.vm_release",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.vm_release",
+      "c_contract": "R4SysFVmReleaseFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.vm_query",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.vm_query",
+      "c_contract": "R4SysFVmQueryFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.thread_create",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.thread_create",
+      "c_contract": "R4SysFThreadCreateFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.thread_exit",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.thread_exit",
+      "c_contract": "R4SysFThreadExitFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.thread_join",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.thread_join",
+      "c_contract": "R4SysFThreadJoinFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.thread_current",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.thread_current",
+      "c_contract": "R4SysFThreadCurrentFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.thread_status",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.thread_status",
+      "c_contract": "R4SysFThreadStatusFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.io_file_read",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.io_file_read",
+      "c_contract": "R4SysFIoFileReadFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.io_file_read_at",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.io_file_read_at",
+      "c_contract": "R4SysFIoFileReadAtFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.io_file_write",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.io_file_write",
+      "c_contract": "R4SysFIoFileWriteFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.io_file_append",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.io_file_append",
+      "c_contract": "R4SysFIoFileAppendFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.io_file_stream_begin",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.io_file_stream_begin",
+      "c_contract": "R4SysFIoFileStreamBeginFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.io_file_stream_write",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.io_file_stream_write",
+      "c_contract": "R4SysFIoFileStreamWriteFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.io_file_stream_finish",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.io_file_stream_finish",
+      "c_contract": "R4SysFIoFileStreamFinishFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.io_file_stream_abort",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.io_file_stream_abort",
+      "c_contract": "R4SysFIoFileStreamAbortFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.io_service_call",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.io_service_call",
+      "c_contract": "R4SysFIoServiceCallFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.io_status",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.io_status",
+      "c_contract": "R4SysFIoStatusFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.io_wait",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.io_wait",
+      "c_contract": "R4SysFIoWaitFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.io_close",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.io_close",
+      "c_contract": "R4SysFIoCloseFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.task_yield",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.task_yield",
+      "c_contract": "R4SysFTaskYieldFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.system_halt",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.system_halt",
+      "c_contract": "R4SysFSystemHaltFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.system_reboot",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.system_reboot",
+      "c_contract": "R4SysFSystemRebootFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.system_poweroff",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.system_poweroff",
+      "c_contract": "R4SysFSystemPoweroffFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.time_state",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.time_state",
+      "c_contract": "R4SysFTimeStateFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.time_set_state",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.time_set_state",
+      "c_contract": "R4SysFTimeSetStateFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.time_seconds_since_midnight",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.time_seconds_since_midnight",
+      "c_contract": "R4SysFTimeSecondsSinceMidnightFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.dir_list",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.dir_list",
+      "c_contract": "R4SysFDirListFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.dir_create",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.dir_create",
+      "c_contract": "R4SysFDirCreateFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.dir_delete",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.dir_delete",
+      "c_contract": "R4SysFDirDeleteFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.drive_info",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.drive_info",
+      "c_contract": "R4SysFDriveInfoFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.file_info",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.file_info",
+      "c_contract": "R4SysFFileInfoFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.file_delete",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.file_delete",
+      "c_contract": "R4SysFFileDeleteFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.file_rename",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.file_rename",
+      "c_contract": "R4SysFFileRenameFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.file_copy",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.file_copy",
+      "c_contract": "R4SysFFileCopyFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.file_move",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.file_move",
+      "c_contract": "R4SysFFileMoveFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.file_read",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.file_read",
+      "c_contract": "R4SysFFileReadFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.file_write",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.file_write",
+      "c_contract": "R4SysFFileWriteFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.file_read_at",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.file_read_at",
+      "c_contract": "R4SysFFileReadAtFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.file_append",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.file_append",
+      "c_contract": "R4SysFFileAppendFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.file_stream_begin",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.file_stream_begin",
+      "c_contract": "R4SysFFileStreamBeginFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.file_stream_write",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.file_stream_write",
+      "c_contract": "R4SysFFileStreamWriteFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.file_stream_finish",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.file_stream_finish",
+      "c_contract": "R4SysFFileStreamFinishFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.file_stream_abort",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.file_stream_abort",
+      "c_contract": "R4SysFFileStreamAbortFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.env_set",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.env_set",
+      "c_contract": "R4SysFEnvSetFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.registry_key_info",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.registry_key_info",
+      "c_contract": "R4SysFRegistryKeyInfoFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.registry_enum_key",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.registry_enum_key",
+      "c_contract": "R4SysFRegistryEnumKeyFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.registry_enum_value",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.registry_enum_value",
+      "c_contract": "R4SysFRegistryEnumValueFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.registry_get_value",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.registry_get_value",
+      "c_contract": "R4SysFRegistryGetValueFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.registry_set_value",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.registry_set_value",
+      "c_contract": "R4SysFRegistrySetValueFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.registry_delete_value",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.registry_delete_value",
+      "c_contract": "R4SysFRegistryDeleteValueFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.service_info",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.service_info",
+      "c_contract": "R4SysFServiceInfoFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.service_detail",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.service_detail",
+      "c_contract": "R4SysFServiceDetailFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.service_set_start_mode",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.service_set_start_mode",
+      "c_contract": "R4SysFServiceSetStartModeFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.service_endpoint_wait",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.service_endpoint_wait",
+      "c_contract": "R4SysFServiceEndpointWaitFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.program_run",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.program_run",
+      "c_contract": "R4SysFProgramRunFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.program_launch",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.program_launch",
+      "c_contract": "R4SysFProgramLaunchFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.program_spawn",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.program_spawn",
+      "c_contract": "R4SysFProgramSpawnFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.program_kill",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.program_kill",
+      "c_contract": "R4SysFProgramKillFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.program_status",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.program_status",
+      "c_contract": "R4SysFProgramStatusFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.program_request_close",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.program_request_close",
+      "c_contract": "R4SysFProgramRequestCloseFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.program_reap_instance",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.program_reap_instance",
+      "c_contract": "R4SysFProgramReapInstanceFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.boot_log_info",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.boot_log_info",
+      "c_contract": "R4SysFBootLogInfoFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.boot_log_read",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.boot_log_read",
+      "c_contract": "R4SysFBootLogReadFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.program_spawn_handle",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.program_spawn_handle",
+      "c_contract": "R4SysFProgramSpawnHandleFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.program_open_handle",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.program_open_handle",
+      "c_contract": "R4SysFProgramOpenHandleFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.program_handle_status",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.program_handle_status",
+      "c_contract": "R4SysFProgramHandleStatusFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.program_handle_request_close",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.program_handle_request_close",
+      "c_contract": "R4SysFProgramHandleRequestCloseFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.program_handle_kill",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.program_handle_kill",
+      "c_contract": "R4SysFProgramHandleKillFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.program_handle_wait",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.program_handle_wait",
+      "c_contract": "R4SysFProgramHandleWaitFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.program_handle_reap",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.program_handle_reap",
+      "c_contract": "R4SysFProgramHandleReapFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.program_completion_read",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.program_completion_read",
+      "c_contract": "R4SysFProgramCompletionReadFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.program_inventory_begin",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.program_inventory_begin",
+      "c_contract": "R4SysFProgramInventoryBeginFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.program_inventory_programs",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.program_inventory_programs",
+      "c_contract": "R4SysFProgramInventoryProgramsFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.program_inventory_tasks",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.program_inventory_tasks",
+      "c_contract": "R4SysFProgramInventoryTasksFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.program_inventory_threads",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.program_inventory_threads",
+      "c_contract": "R4SysFProgramInventoryThreadsFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.thread_create_handle",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.thread_create_handle",
+      "c_contract": "R4SysFThreadCreateHandleFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.thread_handle_join",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.thread_handle_join",
+      "c_contract": "R4SysFThreadHandleJoinFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.thread_handle_status",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.thread_handle_status",
+      "c_contract": "R4SysFThreadHandleStatusFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.file_replace_atomic",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.file_replace_atomic",
+      "c_contract": "R4SysFFileReplaceAtomicFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.file_delete_if_match",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.file_delete_if_match",
+      "c_contract": "R4SysFFileDeleteIfMatchFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.file_update_atomic_checked",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.file_update_atomic_checked",
+      "c_contract": "R4SysFFileUpdateAtomicCheckedFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.path_names_equal_collated",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.path_names_equal_collated",
+      "c_contract": "R4SysFPathNamesEqualCollatedFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.file_update_cleanup_checked",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.file_update_cleanup_checked",
+      "c_contract": "R4SysFFileUpdateCleanupCheckedFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.file_stream_declare_publish",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.file_stream_declare_publish",
+      "c_contract": "R4SysFFileStreamDeclarePublishFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.module_resource_stat",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.module_resource_stat",
+      "c_contract": "R4SysFModuleResourceStatFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.module_resource_read",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.module_resource_read",
+      "c_contract": "R4SysFModuleResourceReadFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.program_module_path",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.program_module_path",
+      "c_contract": "R4SysFProgramModulePathFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.program_module_running",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.program_module_running",
+      "c_contract": "R4SysFProgramModuleRunningFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.monotonic_clock",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.monotonic_clock",
+      "c_contract": "R4SysFMonotonicClockFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.boot_ready",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.boot_ready",
+      "c_contract": "R4SysFBootReadyFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.registry_snapshot_begin",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.registry_snapshot_begin",
+      "c_contract": "R4SysFRegistrySnapshotBeginFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.registry_snapshot_page",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.registry_snapshot_page",
+      "c_contract": "R4SysFRegistrySnapshotPageFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.registry_batch_mutate",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.registry_batch_mutate",
+      "c_contract": "R4SysFRegistryBatchMutateFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.io_file_write_at",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.io_file_write_at",
+      "c_contract": "R4SysFIoFileWriteAtFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.io_file_info",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.io_file_info",
+      "c_contract": "R4SysFIoFileInfoFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.io_file_lock",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.io_file_lock",
+      "c_contract": "R4SysFIoFileLockFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.storage_inventory",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.storage_inventory",
+      "c_contract": "R4SysFStorageInventoryFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.storage_device",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.storage_device",
+      "c_contract": "R4SysFStorageDeviceFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.storage_partition",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.storage_partition",
+      "c_contract": "R4SysFStoragePartitionFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.storage_volume",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.storage_volume",
+      "c_contract": "R4SysFStorageVolumeFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.storage_claim_begin",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.storage_claim_begin",
+      "c_contract": "R4SysFStorageClaimBeginFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.storage_claim_end",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.storage_claim_end",
+      "c_contract": "R4SysFStorageClaimEndFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.storage_read",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.storage_read",
+      "c_contract": "R4SysFStorageReadFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.storage_claim_read",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.storage_claim_read",
+      "c_contract": "R4SysFStorageClaimReadFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.storage_claim_write",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.storage_claim_write",
+      "c_contract": "R4SysFStorageClaimWriteFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.storage_claim_flush",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.storage_claim_flush",
+      "c_contract": "R4SysFStorageClaimFlushFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.storage_rescan",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.storage_rescan",
+      "c_contract": "R4SysFStorageRescanFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.storage_mount",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.storage_mount",
+      "c_contract": "R4SysFStorageMountFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.storage_unmount",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.storage_unmount",
+      "c_contract": "R4SysFStorageUnmountFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.storage_use_begin",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.storage_use_begin",
+      "c_contract": "R4SysFStorageUseBeginFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.storage_use_end",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.storage_use_end",
+      "c_contract": "R4SysFStorageUseEndFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.directory_change_begin",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.directory_change_begin",
+      "c_contract": "R4SysFDirectoryChangeBeginFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.directory_change_poll",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.directory_change_poll",
+      "c_contract": "R4SysFDirectoryChangePollFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.file_copy_buffered",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.file_copy_buffered",
+      "c_contract": "R4SysFFileCopyBufferedFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.notification_create",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.notification_create",
+      "c_contract": "R4SysFNotificationCreateFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.notification_query",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.notification_query",
+      "c_contract": "R4SysFNotificationQueryFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.notification_notify",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.notification_notify",
+      "c_contract": "R4SysFNotificationNotifyFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.notification_wait",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.notification_wait",
+      "c_contract": "R4SysFNotificationWaitFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.notification_close",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.notification_close",
+      "c_contract": "R4SysFNotificationCloseFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.program_local_get",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.program_local_get",
+      "c_contract": "R4SysFProgramLocalGetFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.program_local_publish",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.program_local_publish",
+      "c_contract": "R4SysFProgramLocalPublishFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.thread_current_handle",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.thread_current_handle",
+      "c_contract": "R4SysFThreadCurrentHandleFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.cpu_capacity",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.cpu_capacity",
+      "c_contract": "R4SysFCpuCapacityFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.program_exit",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.program_exit",
+      "c_contract": "R4SysFProgramExitFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.platform_input_snapshot",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.platform_input_snapshot",
+      "c_contract": "R4SysFPlatformInputSnapshotFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.directory_next",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.directory_next",
+      "c_contract": "R4SysFDirectoryNextFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.thread_placement_get",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.thread_placement_get",
+      "c_contract": "R4SysFThreadPlacementGetFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.thread_placement_set",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.thread_placement_set",
+      "c_contract": "R4SysFThreadPlacementSetFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.system_power_transition",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.system_power_transition",
+      "c_contract": "R4SysFSystemPowerTransitionFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.entropy_source_info",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.entropy_source_info",
+      "c_contract": "R4SysFEntropySourceInfoFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.entropy_fill",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.entropy_fill",
+      "c_contract": "R4SysFEntropyFillFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.program_lifecycle_begin",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.program_lifecycle_begin",
+      "c_contract": "R4SysFProgramLifecycleBeginFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.program_lifecycle_programs",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.program_lifecycle_programs",
+      "c_contract": "R4SysFProgramLifecycleProgramsFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.drive_info_geometry",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.drive_info_geometry",
+      "c_contract": "R4SysFDriveInfoGeometryFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.directory_batch",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.directory_batch",
+      "c_contract": "R4SysFDirectoryBatchFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.program_observation_retain",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.program_observation_retain",
+      "c_contract": "R4SysFProgramObservationRetainFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.program_observation_wait",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.program_observation_wait",
+      "c_contract": "R4SysFProgramObservationWaitFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.program_observation_read",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.program_observation_read",
+      "c_contract": "R4SysFProgramObservationReadFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.program_observation_release",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.program_observation_release",
+      "c_contract": "R4SysFProgramObservationReleaseFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.file_name_limits",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.file_name_limits",
+      "c_contract": "R4SysFFileNameLimitsFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.service_bound_detail",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.service_bound_detail",
+      "c_contract": "R4SysFServiceBoundDetailFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.service_stop_bound",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.service_stop_bound",
+      "c_contract": "R4SysFServiceStopBoundFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.service_inventory_page",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.service_inventory_page",
+      "c_contract": "R4SysFServiceInventoryPageFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.service_control_bound",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.service_control_bound",
+      "c_contract": "R4SysFServiceControlBoundFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.system_update_target_supported",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.system_update_target_supported",
+      "c_contract": "R4SysFSystemUpdateTargetSupportedFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.file_metadata2",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.file_metadata2",
+      "c_contract": "R4SysFFileMetadata2Fn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.directory_metadata_batch2",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.directory_metadata_batch2",
+      "c_contract": "R4SysFDirectoryMetadataBatch2Fn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.waitset_create",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.waitset_create",
+      "c_contract": "R4SysFWaitsetCreateFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.waitset_enroll",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.waitset_enroll",
+      "c_contract": "R4SysFWaitsetEnrollFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.waitset_rearm",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.waitset_rearm",
+      "c_contract": "R4SysFWaitsetRearmFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.waitset_remove",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.waitset_remove",
+      "c_contract": "R4SysFWaitsetRemoveFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.waitset_wait",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.waitset_wait",
+      "c_contract": "R4SysFWaitsetWaitFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.waitset_close",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.waitset_close",
+      "c_contract": "R4SysFWaitsetCloseFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.waitset_source_prepare",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.waitset_source_prepare",
+      "c_contract": "R4SysFWaitsetSourcePrepareFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.byte_pipe_create",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.byte_pipe_create",
+      "c_contract": "R4SysFBytePipeCreateFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.byte_pipe_dup",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.byte_pipe_dup",
+      "c_contract": "R4SysFBytePipeDupFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.byte_pipe_read",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.byte_pipe_read",
+      "c_contract": "R4SysFBytePipeReadFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.byte_pipe_write",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.byte_pipe_write",
+      "c_contract": "R4SysFBytePipeWriteFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.byte_pipe_cancel",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.byte_pipe_cancel",
+      "c_contract": "R4SysFBytePipeCancelFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.byte_pipe_close",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.byte_pipe_close",
+      "c_contract": "R4SysFBytePipeCloseFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.byte_pipe_info",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.byte_pipe_info",
+      "c_contract": "R4SysFBytePipeInfoFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.program_launch_io",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.program_launch_io",
+      "c_contract": "R4SysFProgramLaunchIoFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.program_stdio",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.program_stdio",
+      "c_contract": "R4SysFProgramStdioFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.service_endpoint_client",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.service_endpoint_client",
+      "c_contract": "R4SysFServiceEndpointClientFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4SYS.storage_activity",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4SysFns2.storage_activity",
+      "c_contract": "R4SysFStorageActivityFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.read_key",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.read_key",
+      "c_contract": "R4DeskFReadKeyFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.mouse_state",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.mouse_state",
+      "c_contract": "R4DeskFMouseStateFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.mouse_show",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.mouse_show",
+      "c_contract": "R4DeskFMouseShowFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.mouse_hide",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.mouse_hide",
+      "c_contract": "R4DeskFMouseHideFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.keyboard_layout_current",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.keyboard_layout_current",
+      "c_contract": "R4DeskFKeyboardLayoutCurrentFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.keyboard_layout_at",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.keyboard_layout_at",
+      "c_contract": "R4DeskFKeyboardLayoutAtFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.keyboard_layout_set",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.keyboard_layout_set",
+      "c_contract": "R4DeskFKeyboardLayoutSetFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.program_set_window",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.program_set_window",
+      "c_contract": "R4DeskFProgramSetWindowFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.program_set_console_host",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.program_set_console_host",
+      "c_contract": "R4DeskFProgramSetConsoleHostFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.program_request_host_launch",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.program_request_host_launch",
+      "c_contract": "R4DeskFProgramRequestHostLaunchFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.program_take_host_launch",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.program_take_host_launch",
+      "c_contract": "R4DeskFProgramTakeHostLaunchFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.program_window_id",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.program_window_id",
+      "c_contract": "R4DeskFProgramWindowIdFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.gui_window_info",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.gui_window_info",
+      "c_contract": "R4DeskFGuiWindowInfoFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.gui_set_window_info",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.gui_set_window_info",
+      "c_contract": "R4DeskFGuiSetWindowInfoFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.gui_poll_event",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.gui_poll_event",
+      "c_contract": "R4DeskFGuiPollEventFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.gui_push_event",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.gui_push_event",
+      "c_contract": "R4DeskFGuiPushEventFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.gui_set_text",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.gui_set_text",
+      "c_contract": "R4DeskFGuiSetTextFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.gui_text",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.gui_text",
+      "c_contract": "R4DeskFGuiTextFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.gui_revision",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.gui_revision",
+      "c_contract": "R4DeskFGuiRevisionFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.gui_command",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.gui_command",
+      "c_contract": "R4DeskFGuiCommandFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.gui_set_title",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.gui_set_title",
+      "c_contract": "R4DeskFGuiSetTitleFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.gui_title",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.gui_title",
+      "c_contract": "R4DeskFGuiTitleFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.gui_set_min_size",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.gui_set_min_size",
+      "c_contract": "R4DeskFGuiSetMinSizeFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.gui_min_size",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.gui_min_size",
+      "c_contract": "R4DeskFGuiMinSizeFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.console_output",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.console_output",
+      "c_contract": "R4DeskFConsoleOutputFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.console_revision",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.console_revision",
+      "c_contract": "R4DeskFConsoleRevisionFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.console_state",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.console_state",
+      "c_contract": "R4DeskFConsoleStateFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.console_set_metrics",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.console_set_metrics",
+      "c_contract": "R4DeskFConsoleSetMetricsFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.console_push_key",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.console_push_key",
+      "c_contract": "R4DeskFConsolePushKeyFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.console_write",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.console_write",
+      "c_contract": "R4DeskFConsoleWriteFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.console_read",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.console_read",
+      "c_contract": "R4DeskFConsoleReadFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.clipboard_write",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.clipboard_write",
+      "c_contract": "R4DeskFClipboardWriteFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.clipboard_read",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.clipboard_read",
+      "c_contract": "R4DeskFClipboardReadFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.clipboard_revision",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.clipboard_revision",
+      "c_contract": "R4DeskFClipboardRevisionFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.clipboard_info",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.clipboard_info",
+      "c_contract": "R4DeskFClipboardInfoFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.clipboard_clear",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.clipboard_clear",
+      "c_contract": "R4DeskFClipboardClearFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.read_key_codepoint",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.read_key_codepoint",
+      "c_contract": "R4DeskFReadKeyCodepointFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.remote_frame_info",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.remote_frame_info",
+      "c_contract": "R4DeskFRemoteFrameInfoFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.remote_frame_read",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.remote_frame_read",
+      "c_contract": "R4DeskFRemoteFrameReadFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.remote_frame_wait",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.remote_frame_wait",
+      "c_contract": "R4DeskFRemoteFrameWaitFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.remote_frame_publish",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.remote_frame_publish",
+      "c_contract": "R4DeskFRemoteFramePublishFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.remote_input_push",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.remote_input_push",
+      "c_contract": "R4DeskFRemoteInputPushFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.remote_input_poll",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.remote_input_poll",
+      "c_contract": "R4DeskFRemoteInputPollFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.remote_input_status",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.remote_input_status",
+      "c_contract": "R4DeskFRemoteInputStatusFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.desktop_activity_wait",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.desktop_activity_wait",
+      "c_contract": "R4DeskFDesktopActivityWaitFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.remote_frame_map",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.remote_frame_map",
+      "c_contract": "R4DeskFRemoteFrameMapFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.program_current_console_host",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.program_current_console_host",
+      "c_contract": "R4DeskFProgramCurrentConsoleHostFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.program_request_desktop",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.program_request_desktop",
+      "c_contract": "R4DeskFProgramRequestDesktopFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.program_spawn_with_console_host",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.program_spawn_with_console_host",
+      "c_contract": "R4DeskFProgramSpawnWithConsoleHostFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.program_spawn_with_console_host_handle",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.program_spawn_with_console_host_handle",
+      "c_contract": "R4DeskFProgramSpawnWithConsoleHostHandleFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.program_set_window_handle",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.program_set_window_handle",
+      "c_contract": "R4DeskFProgramSetWindowHandleFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.console_push_input",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.console_push_input",
+      "c_contract": "R4DeskFConsolePushInputFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.remote_frame_acquire",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.remote_frame_acquire",
+      "c_contract": "R4DeskFRemoteFrameAcquireFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.remote_frame_release",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.remote_frame_release",
+      "c_contract": "R4DeskFRemoteFrameReleaseFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.remote_frame_consumers",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.remote_frame_consumers",
+      "c_contract": "R4DeskFRemoteFrameConsumersFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.remote_frame_publish_regions",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.remote_frame_publish_regions",
+      "c_contract": "R4DeskFRemoteFramePublishRegionsFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.console_input_wait",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.console_input_wait",
+      "c_contract": "R4DeskFConsoleInputWaitFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.physical_key_poll",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.physical_key_poll",
+      "c_contract": "R4DeskFPhysicalKeyPollFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.mouse_motion",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.mouse_motion",
+      "c_contract": "R4DeskFMouseMotionFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.remote_frame_snapshot_acquire",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.remote_frame_snapshot_acquire",
+      "c_contract": "R4DeskFRemoteFrameSnapshotAcquireFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.remote_frame_snapshot_release",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.remote_frame_snapshot_release",
+      "c_contract": "R4DeskFRemoteFrameSnapshotReleaseFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.remote_frame_source_reset",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.remote_frame_source_reset",
+      "c_contract": "R4DeskFRemoteFrameSourceResetFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.remote_frame_capture_stats",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.remote_frame_capture_stats",
+      "c_contract": "R4DeskFRemoteFrameCaptureStatsFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.desktop_activity_notify",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.desktop_activity_notify",
+      "c_contract": "R4DeskFDesktopActivityNotifyFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.console_read_events",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.console_read_events",
+      "c_contract": "R4DeskFConsoleReadEventsFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.console_push_events",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.console_push_events",
+      "c_contract": "R4DeskFConsolePushEventsFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.console_text_info",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.console_text_info",
+      "c_contract": "R4DeskFConsoleTextInfoFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.console_set_encoding",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.console_set_encoding",
+      "c_contract": "R4DeskFConsoleSetEncodingFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.gui_activity_wait",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.gui_activity_wait",
+      "c_contract": "R4DeskFGuiActivityWaitFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.gui_activity_notify",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.gui_activity_notify",
+      "c_contract": "R4DeskFGuiActivityNotifyFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.gui_pointer_capture_info",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.gui_pointer_capture_info",
+      "c_contract": "R4DeskFGuiPointerCaptureInfoFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.gui_pointer_capture_acquire",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.gui_pointer_capture_acquire",
+      "c_contract": "R4DeskFGuiPointerCaptureAcquireFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.gui_pointer_capture_release",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.gui_pointer_capture_release",
+      "c_contract": "R4DeskFGuiPointerCaptureReleaseFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.gui_pointer_capture_host",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.gui_pointer_capture_host",
+      "c_contract": "R4DeskFGuiPointerCaptureHostFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.gui_host_input",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.gui_host_input",
+      "c_contract": "R4DeskFGuiHostInputFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DESK.gui_window_appearance",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DeskFns2.gui_window_appearance",
+      "c_contract": "R4DeskFGuiWindowAppearanceFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.screen_width",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.screen_width",
+      "c_contract": "R4DrawFScreenWidthFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.screen_height",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.screen_height",
+      "c_contract": "R4DrawFScreenHeightFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.clear",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.clear",
+      "c_contract": "R4DrawFClearFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.rect",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.rect",
+      "c_contract": "R4DrawFRectFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.text",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.text",
+      "c_contract": "R4DrawFTextFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.display_revision",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.display_revision",
+      "c_contract": "R4DrawFDisplayRevisionFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.display_begin_frame",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.display_begin_frame",
+      "c_contract": "R4DrawFDisplayBeginFrameFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.display_begin_frame_rect",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.display_begin_frame_rect",
+      "c_contract": "R4DrawFDisplayBeginFrameRectFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.display_present",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.display_present",
+      "c_contract": "R4DrawFDisplayPresentFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.display_blit_xrgb32",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.display_blit_xrgb32",
+      "c_contract": "R4DrawFDisplayBlitXrgb32Fn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gui_clear",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gui_clear",
+      "c_contract": "R4DrawFGuiClearFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gui_rect",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gui_rect",
+      "c_contract": "R4DrawFGuiRectFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gui_draw_text",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gui_draw_text",
+      "c_contract": "R4DrawFGuiDrawTextFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gui_draw_text_ex",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gui_draw_text_ex",
+      "c_contract": "R4DrawFGuiDrawTextExFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gui_blit",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gui_blit",
+      "c_contract": "R4DrawFGuiBlitFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gui_raster_read",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gui_raster_read",
+      "c_contract": "R4DrawFGuiRasterReadFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gui_present",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gui_present",
+      "c_contract": "R4DrawFGuiPresentFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.font_count",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.font_count",
+      "c_contract": "R4DrawFFontCountFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.font_info",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.font_info",
+      "c_contract": "R4DrawFFontInfoFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.font_measure",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.font_measure",
+      "c_contract": "R4DrawFFontMeasureFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gui_set_font",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gui_set_font",
+      "c_contract": "R4DrawFGuiSetFontFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gui_font",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gui_font",
+      "c_contract": "R4DrawFGuiFontFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.text_font",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.text_font",
+      "c_contract": "R4DrawFTextFontFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.font_reload",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.font_reload",
+      "c_contract": "R4DrawFFontReloadFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.font_glyph_row",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.font_glyph_row",
+      "c_contract": "R4DrawFFontGlyphRowFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gui_blend_alpha8",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gui_blend_alpha8",
+      "c_contract": "R4DrawFGuiBlendAlpha8Fn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gui_frame_begin",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gui_frame_begin",
+      "c_contract": "R4DrawFGuiFrameBeginFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gui_frame_append",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gui_frame_append",
+      "c_contract": "R4DrawFGuiFrameAppendFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gui_frame_commit",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gui_frame_commit",
+      "c_contract": "R4DrawFGuiFrameCommitFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gui_frame_cancel",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gui_frame_cancel",
+      "c_contract": "R4DrawFGuiFrameCancelFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gui_frame_info",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gui_frame_info",
+      "c_contract": "R4DrawFGuiFrameInfoFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gui_frame_read",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gui_frame_read",
+      "c_contract": "R4DrawFGuiFrameReadFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.display_blit_xrgb32_stride",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.display_blit_xrgb32_stride",
+      "c_contract": "R4DrawFDisplayBlitXrgb32StrideFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.display_present_regions",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.display_present_regions",
+      "c_contract": "R4DrawFDisplayPresentRegionsFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.display_present_capabilities",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.display_present_capabilities",
+      "c_contract": "R4DrawFDisplayPresentCapabilitiesFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.display_present_completion",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.display_present_completion",
+      "c_contract": "R4DrawFDisplayPresentCompletionFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gui_frame_begin_damage",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gui_frame_begin_damage",
+      "c_contract": "R4DrawFGuiFrameBeginDamageFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gui_frame_generation_info",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gui_frame_generation_info",
+      "c_contract": "R4DrawFGuiFrameGenerationInfoFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gui_frame_generation_read",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gui_frame_generation_read",
+      "c_contract": "R4DrawFGuiFrameGenerationReadFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.font_glyph_bitmap",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.font_glyph_bitmap",
+      "c_contract": "R4DrawFFontGlyphBitmapFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.font_revision",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.font_revision",
+      "c_contract": "R4DrawFFontRevisionFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gui_frame_begin_replace",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gui_frame_begin_replace",
+      "c_contract": "R4DrawFGuiFrameBeginReplaceFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gui_frame_stream_info",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gui_frame_stream_info",
+      "c_contract": "R4DrawFGuiFrameStreamInfoFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gui_shared_raster_create",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gui_shared_raster_create",
+      "c_contract": "R4DrawFGuiSharedRasterCreateFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gui_shared_raster_destroy",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gui_shared_raster_destroy",
+      "c_contract": "R4DrawFGuiSharedRasterDestroyFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gui_shared_raster_map_write",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gui_shared_raster_map_write",
+      "c_contract": "R4DrawFGuiSharedRasterMapWriteFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gui_shared_raster_publish",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gui_shared_raster_publish",
+      "c_contract": "R4DrawFGuiSharedRasterPublishFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gui_shared_raster_acquire",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gui_shared_raster_acquire",
+      "c_contract": "R4DrawFGuiSharedRasterAcquireFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gui_shared_raster_release",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gui_shared_raster_release",
+      "c_contract": "R4DrawFGuiSharedRasterReleaseFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_buffer_create",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_buffer_create",
+      "c_contract": "R4DrawFGfxBufferCreateFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_buffer_describe",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_buffer_describe",
+      "c_contract": "R4DrawFGfxBufferDescribeFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_buffer_import",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_buffer_import",
+      "c_contract": "R4DrawFGfxBufferImportFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_buffer_release",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_buffer_release",
+      "c_contract": "R4DrawFGfxBufferReleaseFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_buffer_map",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_buffer_map",
+      "c_contract": "R4DrawFGfxBufferMapFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_buffer_unmap",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_buffer_unmap",
+      "c_contract": "R4DrawFGfxBufferUnmapFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_buffer_export_raster",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_buffer_export_raster",
+      "c_contract": "R4DrawFGfxBufferExportRasterFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_buffer_stats",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_buffer_stats",
+      "c_contract": "R4DrawFGfxBufferStatsFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_queue_open",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_queue_open",
+      "c_contract": "R4DrawFGfxQueueOpenFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_queue_close",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_queue_close",
+      "c_contract": "R4DrawFGfxQueueCloseFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_queue_submit",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_queue_submit",
+      "c_contract": "R4DrawFGfxQueueSubmitFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_fence_query",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_fence_query",
+      "c_contract": "R4DrawFGfxFenceQueryFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_fence_wait",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_fence_wait",
+      "c_contract": "R4DrawFGfxFenceWaitFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_fence_cancel",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_fence_cancel",
+      "c_contract": "R4DrawFGfxFenceCancelFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_fence_release",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_fence_release",
+      "c_contract": "R4DrawFGfxFenceReleaseFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_queue_backend",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_queue_backend",
+      "c_contract": "R4DrawFGfxQueueBackendFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_output_revision",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_output_revision",
+      "c_contract": "R4DrawFGfxOutputRevisionFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_output_info",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_output_info",
+      "c_contract": "R4DrawFGfxOutputInfoFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_output_mode",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_output_mode",
+      "c_contract": "R4DrawFGfxOutputModeFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_output_edid",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_output_edid",
+      "c_contract": "R4DrawFGfxOutputEdidFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_atomic_test",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_atomic_test",
+      "c_contract": "R4DrawFGfxAtomicTestFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_atomic_commit",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_atomic_commit",
+      "c_contract": "R4DrawFGfxAtomicCommitFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_atomic_submit",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_atomic_submit",
+      "c_contract": "R4DrawFGfxAtomicSubmitFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_atomic_status",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_atomic_status",
+      "c_contract": "R4DrawFGfxAtomicStatusFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_atomic_resolve",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_atomic_resolve",
+      "c_contract": "R4DrawFGfxAtomicResolveFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.display_presentation_stats",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.display_presentation_stats",
+      "c_contract": "R4DrawFDisplayPresentationStatsFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.display_cursor_info",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.display_cursor_info",
+      "c_contract": "R4DrawFDisplayCursorInfoFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.display_cursor_submit",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.display_cursor_submit",
+      "c_contract": "R4DrawFDisplayCursorSubmitFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.display_cursor_status",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.display_cursor_status",
+      "c_contract": "R4DrawFDisplayCursorStatusFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_queue_backend_info",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_queue_backend_info",
+      "c_contract": "R4DrawFGfxQueueBackendInfoFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_native_start",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_native_start",
+      "c_contract": "R4DrawFGfxNativeStartFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_native_query",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_native_query",
+      "c_contract": "R4DrawFGfxNativeQueryFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_native_receive",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_native_receive",
+      "c_contract": "R4DrawFGfxNativeReceiveFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_native_close",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_native_close",
+      "c_contract": "R4DrawFGfxNativeCloseFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_native_wait",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_native_wait",
+      "c_contract": "R4DrawFGfxNativeWaitFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_queue_submit_render_list",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_queue_submit_render_list",
+      "c_contract": "R4DrawFGfxQueueSubmitRenderListFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.display_presentation_info",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.display_presentation_info",
+      "c_contract": "R4DrawFDisplayPresentationInfoFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.display_presentation_feedback",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.display_presentation_feedback",
+      "c_contract": "R4DrawFDisplayPresentationFeedbackFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.display_output_target",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.display_output_target",
+      "c_contract": "R4DrawFDisplayOutputTargetFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_queue_submit_output",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_queue_submit_output",
+      "c_contract": "R4DrawFGfxQueueSubmitOutputFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.display_output_presentation_info",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.display_output_presentation_info",
+      "c_contract": "R4DrawFDisplayOutputPresentationInfoFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.display_output_presentation_feedback",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.display_output_presentation_feedback",
+      "c_contract": "R4DrawFDisplayOutputPresentationFeedbackFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_queue_submit_render_grid_list",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_queue_submit_render_grid_list",
+      "c_contract": "R4DrawFGfxQueueSubmitRenderGridListFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_output_color",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_output_color",
+      "c_contract": "R4DrawFGfxOutputColorFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_queue_submit_render_color_list",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_queue_submit_render_color_list",
+      "c_contract": "R4DrawFGfxQueueSubmitRenderColorListFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_atomic_test_color",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_atomic_test_color",
+      "c_contract": "R4DrawFGfxAtomicTestColorFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_atomic_submit_color",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_atomic_submit_color",
+      "c_contract": "R4DrawFGfxAtomicSubmitColorFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_output_refresh",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_output_refresh",
+      "c_contract": "R4DrawFGfxOutputRefreshFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_refresh_request",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_refresh_request",
+      "c_contract": "R4DrawFGfxRefreshRequestFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_memory_budget",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_memory_budget",
+      "c_contract": "R4DrawFGfxMemoryBudgetFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_telemetry",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_telemetry",
+      "c_contract": "R4DrawFGfxTelemetryFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_output_power",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_output_power",
+      "c_contract": "R4DrawFGfxOutputPowerFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_power_request",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_power_request",
+      "c_contract": "R4DrawFGfxPowerRequestFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_virtual_start",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_virtual_start",
+      "c_contract": "R4DrawFGfxVirtualStartFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_virtual_query",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_virtual_query",
+      "c_contract": "R4DrawFGfxVirtualQueryFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_virtual_close",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_virtual_close",
+      "c_contract": "R4DrawFGfxVirtualCloseFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_virtual_wait",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_virtual_wait",
+      "c_contract": "R4DrawFGfxVirtualWaitFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_buffer_map_persistent",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_buffer_map_persistent",
+      "c_contract": "R4DrawFGfxBufferMapPersistentFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_queue_backend_properties",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_queue_backend_properties",
+      "c_contract": "R4DrawFGfxQueueBackendPropertiesFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_queue_submit_native",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_queue_submit_native",
+      "c_contract": "R4DrawFGfxQueueSubmitNativeFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_queue_submit_render_color_grid_list",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_queue_submit_render_color_grid_list",
+      "c_contract": "R4DrawFGfxQueueSubmitRenderColorGridListFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_output_brightness",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_output_brightness",
+      "c_contract": "R4DrawFGfxOutputBrightnessFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.gfx_brightness_request",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.gfx_brightness_request",
+      "c_contract": "R4DrawFGfxBrightnessRequestFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DRAW.font_prefix_metrics2",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DrawFns2.font_prefix_metrics2",
+      "c_contract": "R4DrawFFontPrefixMetrics2Fn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4NET.tcp_connect",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4NetFns2.tcp_connect",
+      "c_contract": "R4NetFTcpConnectFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4NET.tcp_write",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4NetFns2.tcp_write",
+      "c_contract": "R4NetFTcpWriteFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4NET.tcp_read",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4NetFns2.tcp_read",
+      "c_contract": "R4NetFTcpReadFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4NET.tcp_close",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4NetFns2.tcp_close",
+      "c_contract": "R4NetFTcpCloseFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4NET.tcp_summary",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4NetFns2.tcp_summary",
+      "c_contract": "R4NetFTcpSummaryFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4NET.tcp_connection",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4NetFns2.tcp_connection",
+      "c_contract": "R4NetFTcpConnectionFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4NET.tcp_echo_listen_once",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4NetFns2.tcp_echo_listen_once",
+      "c_contract": "R4NetFTcpEchoListenOnceFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4NET.tcp_accept_read_once",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4NetFns2.tcp_accept_read_once",
+      "c_contract": "R4NetFTcpAcceptReadOnceFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4NET.net_ipv4_send",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4NetFns2.net_ipv4_send",
+      "c_contract": "R4NetFNetIpv4SendFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4NET.net_ipv4_recv",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4NetFns2.net_ipv4_recv",
+      "c_contract": "R4NetFNetIpv4RecvFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4NET.net_config_get",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4NetFns2.net_config_get",
+      "c_contract": "R4NetFNetConfigGetFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4NET.net_config_set",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4NetFns2.net_config_set",
+      "c_contract": "R4NetFNetConfigSetFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4NET.net_dns_resolve",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4NetFns2.net_dns_resolve",
+      "c_contract": "R4NetFNetDnsResolveFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4NET.net_dns_resolve_server",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4NetFns2.net_dns_resolve_server",
+      "c_contract": "R4NetFNetDnsResolveServerFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4NET.net_dhcp_acquire",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4NetFns2.net_dhcp_acquire",
+      "c_contract": "R4NetFNetDhcpAcquireFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4NET.net_dhcp_renew",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4NetFns2.net_dhcp_renew",
+      "c_contract": "R4NetFNetDhcpRenewFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4NET.net_dhcp_release",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4NetFns2.net_dhcp_release",
+      "c_contract": "R4NetFNetDhcpReleaseFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4NET.net_dhcp_status",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4NetFns2.net_dhcp_status",
+      "c_contract": "R4NetFNetDhcpStatusFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4NET.net_detail_get",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4NetFns2.net_detail_get",
+      "c_contract": "R4NetFNetDetailGetFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4NET.net_diag_run",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4NetFns2.net_diag_run",
+      "c_contract": "R4NetFNetDiagRunFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4NET.ipc_open",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4NetFns2.ipc_open",
+      "c_contract": "R4NetFIpcOpenFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4NET.ipc_send",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4NetFns2.ipc_send",
+      "c_contract": "R4NetFIpcSendFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4NET.ipc_recv",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4NetFns2.ipc_recv",
+      "c_contract": "R4NetFIpcRecvFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4NET.ipc_poll",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4NetFns2.ipc_poll",
+      "c_contract": "R4NetFIpcPollFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4NET.ipc_close",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4NetFns2.ipc_close",
+      "c_contract": "R4NetFIpcCloseFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4NET.ipc_summary",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4NetFns2.ipc_summary",
+      "c_contract": "R4NetFIpcSummaryFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4NET.ipc_channel",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4NetFns2.ipc_channel",
+      "c_contract": "R4NetFIpcChannelFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4NET.serial_link_status",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4NetFns2.serial_link_status",
+      "c_contract": "R4NetFSerialLinkStatusFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4NET.serial_link_poll",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4NetFns2.serial_link_poll",
+      "c_contract": "R4NetFSerialLinkPollFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4NET.serial_link_send_message",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4NetFns2.serial_link_send_message",
+      "c_contract": "R4NetFSerialLinkSendMessageFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4NET.serial_link_host_test",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4NetFns2.serial_link_host_test",
+      "c_contract": "R4NetFSerialLinkHostTestFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4NET.serial_link_inbox",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4NetFns2.serial_link_inbox",
+      "c_contract": "R4NetFSerialLinkInboxFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4NET.net_service_request",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4NetFns2.net_service_request",
+      "c_contract": "R4NetFNetServiceRequestFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4NET.ipc_performance",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4NetFns2.ipc_performance",
+      "c_contract": "R4NetFIpcPerformanceFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4NET.tcp_performance",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4NetFns2.tcp_performance",
+      "c_contract": "R4NetFTcpPerformanceFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4NET.network_traffic",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4NetFns2.network_traffic",
+      "c_contract": "R4NetFNetworkTrafficFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4AUDIO.audio_open_stream",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4AudioFns2.audio_open_stream",
+      "c_contract": "R4AudioFAudioOpenStreamFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4AUDIO.audio_write",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4AudioFns2.audio_write",
+      "c_contract": "R4AudioFAudioWriteFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4AUDIO.audio_close",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4AudioFns2.audio_close",
+      "c_contract": "R4AudioFAudioCloseFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4AUDIO.audio_set_volume",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4AudioFns2.audio_set_volume",
+      "c_contract": "R4AudioFAudioSetVolumeFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4AUDIO.sid_acquire",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4AudioFns2.sid_acquire",
+      "c_contract": "R4AudioFSidAcquireFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4AUDIO.sid_write_register",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4AudioFns2.sid_write_register",
+      "c_contract": "R4AudioFSidWriteRegisterFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4AUDIO.sid_release",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4AudioFns2.sid_release",
+      "c_contract": "R4AudioFSidReleaseFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4AUDIO.sid_load_data",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4AudioFns2.sid_load_data",
+      "c_contract": "R4AudioFSidLoadDataFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4AUDIO.sid_init",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4AudioFns2.sid_init",
+      "c_contract": "R4AudioFSidInitFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4AUDIO.sid_play_frame",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4AudioFns2.sid_play_frame",
+      "c_contract": "R4AudioFSidPlayFrameFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4AUDIO.sid_stop",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4AudioFns2.sid_stop",
+      "c_contract": "R4AudioFSidStopFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4AUDIO.sid_model_name",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4AudioFns2.sid_model_name",
+      "c_contract": "R4AudioFSidModelNameFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4AUDIO.midi_open_synth",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4AudioFns2.midi_open_synth",
+      "c_contract": "R4AudioFMidiOpenSynthFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4AUDIO.midi_send",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4AudioFns2.midi_send",
+      "c_contract": "R4AudioFMidiSendFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4AUDIO.midi_close",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4AudioFns2.midi_close",
+      "c_contract": "R4AudioFMidiCloseFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4AUDIO.opl3_write_register",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4AudioFns2.opl3_write_register",
+      "c_contract": "R4AudioFOpl3WriteRegisterFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4AUDIO.opl3_reset",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4AudioFns2.opl3_reset",
+      "c_contract": "R4AudioFOpl3ResetFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4AUDIO.opl3_render_block",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4AudioFns2.opl3_render_block",
+      "c_contract": "R4AudioFOpl3RenderBlockFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4AUDIO.opl3_stop",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4AudioFns2.opl3_stop",
+      "c_contract": "R4AudioFOpl3StopFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4AUDIO.audio_output_info",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4AudioFns2.audio_output_info",
+      "c_contract": "R4AudioFAudioOutputInfoFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4AUDIO.audio_select_output",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4AudioFns2.audio_select_output",
+      "c_contract": "R4AudioFAudioSelectOutputFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4AUDIO.audio_stream_progress",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4AudioFns2.audio_stream_progress",
+      "c_contract": "R4AudioFAudioStreamProgressFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4AUDIO.audio_set_stream_expectation",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4AudioFns2.audio_set_stream_expectation",
+      "c_contract": "R4AudioFAudioSetStreamExpectationFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4AUDIO.audio_close_stream_progress",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4AudioFns2.audio_close_stream_progress",
+      "c_contract": "R4AudioFAudioCloseStreamProgressFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4AUDIO.audio_output_catalog",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4AudioFns2.audio_output_catalog",
+      "c_contract": "R4AudioFAudioOutputCatalogFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4AUDIO.audio_capture_io",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4AudioFns2.audio_capture_io",
+      "c_contract": "R4AudioFAudioCaptureIoFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.device_inventory_summary",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.device_inventory_summary",
+      "c_contract": "R4DevFDeviceInventorySummaryFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.device_inventory_record",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.device_inventory_record",
+      "c_contract": "R4DevFDeviceInventoryRecordFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.memory_summary",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.memory_summary",
+      "c_contract": "R4DevFMemorySummaryFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.memory_block_count",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.memory_block_count",
+      "c_contract": "R4DevFMemoryBlockCountFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.memory_block",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.memory_block",
+      "c_contract": "R4DevFMemoryBlockFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.memory_pressure_snapshot",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.memory_pressure_snapshot",
+      "c_contract": "R4DevFMemoryPressureSnapshotFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.memory_reclaim_probe",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.memory_reclaim_probe",
+      "c_contract": "R4DevFMemoryReclaimProbeFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.memory_backing_store_probe",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.memory_backing_store_probe",
+      "c_contract": "R4DevFMemoryBackingStoreProbeFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.memory_backing_store_slot_probe",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.memory_backing_store_slot_probe",
+      "c_contract": "R4DevFMemoryBackingStoreSlotProbeFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.memory_pager_gate_probe",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.memory_pager_gate_probe",
+      "c_contract": "R4DevFMemoryPagerGateProbeFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.memory_page_io_probe",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.memory_page_io_probe",
+      "c_contract": "R4DevFMemoryPageIoProbeFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.memory_vm_page_state_probe",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.memory_vm_page_state_probe",
+      "c_contract": "R4DevFMemoryVmPageStateProbeFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.memory_vm_reserve_probe",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.memory_vm_reserve_probe",
+      "c_contract": "R4DevFMemoryVmReserveProbeFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.paging_summary",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.paging_summary",
+      "c_contract": "R4DevFPagingSummaryFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.performance_summary",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.performance_summary",
+      "c_contract": "R4DevFPerformanceSummaryFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.performance_task",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.performance_task",
+      "c_contract": "R4DevFPerformanceTaskFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.performance_storage",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.performance_storage",
+      "c_contract": "R4DevFPerformanceStorageFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.performance_boot_phase",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.performance_boot_phase",
+      "c_contract": "R4DevFPerformanceBootPhaseFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.protocol_status",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.protocol_status",
+      "c_contract": "R4DevFProtocolStatusFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.protocol_dispatch",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.protocol_dispatch",
+      "c_contract": "R4DevFProtocolDispatchFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.display_summary",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.display_summary",
+      "c_contract": "R4DevFDisplaySummaryFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.hardware_summary",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.hardware_summary",
+      "c_contract": "R4DevFHardwareSummaryFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.boot_info_summary",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.boot_info_summary",
+      "c_contract": "R4DevFBootInfoSummaryFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.boot_info_memory_count",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.boot_info_memory_count",
+      "c_contract": "R4DevFBootInfoMemoryCountFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.boot_info_memory_entry",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.boot_info_memory_entry",
+      "c_contract": "R4DevFBootInfoMemoryEntryFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.program_instance_storage_self_test",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.program_instance_storage_self_test",
+      "c_contract": "R4DevFProgramInstanceStorageSelfTestFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.program_registry_summary_v2",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.program_registry_summary_v2",
+      "c_contract": "R4DevFProgramRegistrySummaryV2Fn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.program_registry_self_test_v2",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.program_registry_self_test_v2",
+      "c_contract": "R4DevFProgramRegistrySelfTestV2Fn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.execution_inventory_summary",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.execution_inventory_summary",
+      "c_contract": "R4DevFExecutionInventorySummaryFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.program_instance_storage_summary_v2",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.program_instance_storage_summary_v2",
+      "c_contract": "R4DevFProgramInstanceStorageSummaryV2Fn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.kernel_version",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.kernel_version",
+      "c_contract": "R4DevFKernelVersionFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.performance_boot_phase_clock",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.performance_boot_phase_clock",
+      "c_contract": "R4DevFPerformanceBootPhaseClockFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.performance_irq_timing",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.performance_irq_timing",
+      "c_contract": "R4DevFPerformanceIrqTimingFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.performance_boot_summary",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.performance_boot_summary",
+      "c_contract": "R4DevFPerformanceBootSummaryFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.performance_driver_work",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.performance_driver_work",
+      "c_contract": "R4DevFPerformanceDriverWorkFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.performance_pci_inventory",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.performance_pci_inventory",
+      "c_contract": "R4DevFPerformancePciInventoryFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.performance_input",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.performance_input",
+      "c_contract": "R4DevFPerformanceInputFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.display_state",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.display_state",
+      "c_contract": "R4DevFDisplayStateFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.driver_module_info",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.driver_module_info",
+      "c_contract": "R4DevFDriverModuleInfoFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.performance_instrumentation",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.performance_instrumentation",
+      "c_contract": "R4DevFPerformanceInstrumentationFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.performance_lock",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.performance_lock",
+      "c_contract": "R4DevFPerformanceLockFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.performance_stack",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.performance_stack",
+      "c_contract": "R4DevFPerformanceStackFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.stack_fault",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.stack_fault",
+      "c_contract": "R4DevFStackFaultFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.memory_kernel_heap_check",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.memory_kernel_heap_check",
+      "c_contract": "R4DevFMemoryKernelHeapCheckFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.scheduler_kernel_check",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.scheduler_kernel_check",
+      "c_contract": "R4DevFSchedulerKernelCheckFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.smp_kernel_check",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.smp_kernel_check",
+      "c_contract": "R4DevFSmpKernelCheckFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.performance_smp_tlb",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.performance_smp_tlb",
+      "c_contract": "R4DevFPerformanceSmpTlbFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.storage_block_queue_check",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.storage_block_queue_check",
+      "c_contract": "R4DevFStorageBlockQueueCheckFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.storage_nvme_check",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.storage_nvme_check",
+      "c_contract": "R4DevFStorageNvmeCheckFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.usb_contract_check",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.usb_contract_check",
+      "c_contract": "R4DevFUsbContractCheckFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.serial_count",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.serial_count",
+      "c_contract": "R4DevFSerialCountFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.serial_port_at",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.serial_port_at",
+      "c_contract": "R4DevFSerialPortAtFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.serial_open",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.serial_open",
+      "c_contract": "R4DevFSerialOpenFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.serial_configure",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.serial_configure",
+      "c_contract": "R4DevFSerialConfigureFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.serial_read",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.serial_read",
+      "c_contract": "R4DevFSerialReadFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.serial_write",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.serial_write",
+      "c_contract": "R4DevFSerialWriteFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.serial_drain",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.serial_drain",
+      "c_contract": "R4DevFSerialDrainFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.serial_status",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.serial_status",
+      "c_contract": "R4DevFSerialStatusFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.serial_cancel",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.serial_cancel",
+      "c_contract": "R4DevFSerialCancelFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.serial_close",
+      "kind": "group_slot",
+      "exposure": "public",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.serial_close",
+      "c_contract": "R4DevFSerialCloseFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.cpu_topology",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.cpu_topology",
+      "c_contract": "R4DevFCpuTopologyFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.cpu_cache_topology",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.cpu_cache_topology",
+      "c_contract": "R4DevFCpuCacheTopologyFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.cpu_lifecycle",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.cpu_lifecycle",
+      "c_contract": "R4DevFCpuLifecycleFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.kernel_cpu_lifecycle_check",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.kernel_cpu_lifecycle_check",
+      "c_contract": "R4DevFKernelCpuLifecycleCheckFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.cpu_capabilities",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.cpu_capabilities",
+      "c_contract": "R4DevFCpuCapabilitiesFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.cpu_feature",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.cpu_feature",
+      "c_contract": "R4DevFCpuFeatureFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.cpu_register_read",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.cpu_register_read",
+      "c_contract": "R4DevFCpuRegisterReadFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.kernel_cpu_register_check",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.kernel_cpu_register_check",
+      "c_contract": "R4DevFKernelCpuRegisterCheckFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.cpu_power_info",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.cpu_power_info",
+      "c_contract": "R4DevFCpuPowerInfoFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.cpu_power_capture",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.cpu_power_capture",
+      "c_contract": "R4DevFCpuPowerCaptureFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.cpu_performance",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.cpu_performance",
+      "c_contract": "R4DevFCpuPerformanceFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.cpu_cppc",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.cpu_cppc",
+      "c_contract": "R4DevFCpuCppcFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.cpu_performance_hint",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.cpu_performance_hint",
+      "c_contract": "R4DevFCpuPerformanceHintFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.cpu_firmware_performance",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.cpu_firmware_performance",
+      "c_contract": "R4DevFCpuFirmwarePerformanceFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.cpu_idle_info",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.cpu_idle_info",
+      "c_contract": "R4DevFCpuIdleInfoFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.cpu_machine_info",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.cpu_machine_info",
+      "c_contract": "R4DevFCpuMachineInfoFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.cpu_machine_bank",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.cpu_machine_bank",
+      "c_contract": "R4DevFCpuMachineBankFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.cpu_microcode_info",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.cpu_microcode_info",
+      "c_contract": "R4DevFCpuMicrocodeInfoFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.cpu_pmu_info",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.cpu_pmu_info",
+      "c_contract": "R4DevFCpuPmuInfoFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.cpu_pmu_measure",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.cpu_pmu_measure",
+      "c_contract": "R4DevFCpuPmuMeasureFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.cpu_pmu_result",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.cpu_pmu_result",
+      "c_contract": "R4DevFCpuPmuResultFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.cpu_acceleration_info",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.cpu_acceleration_info",
+      "c_contract": "R4DevFCpuAccelerationInfoFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.cpu_acceleration_work",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.cpu_acceleration_work",
+      "c_contract": "R4DevFCpuAccelerationWorkFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.fpu_observation",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.fpu_observation",
+      "c_contract": "R4DevFFpuObservationFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.firmware_system_uuid",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.firmware_system_uuid",
+      "c_contract": "R4DevFFirmwareSystemUuidFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.device_inventory_capture",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.device_inventory_capture",
+      "c_contract": "R4DevFDeviceInventoryCaptureFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.display_blit_check",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.display_blit_check",
+      "c_contract": "R4DevFDisplayBlitCheckFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.cpu_time_info",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.cpu_time_info",
+      "c_contract": "R4DevFCpuTimeInfoFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.physical_memory_usage",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.physical_memory_usage",
+      "c_contract": "R4DevFPhysicalMemoryUsageFn",
+      "coverage": "generated_signature"
+    },
+    {
+      "id": "R4DEV.dram_traffic",
+      "kind": "group_slot",
+      "exposure": "advanced",
+      "language_parity": "zig_and_c_required",
+      "zig_contract": "R4DevFns2.dram_traffic",
+      "c_contract": "R4DevFDramTrafficFn",
+      "coverage": "generated_signature"
+    }
+  ],
+  "cross_language_fixtures": [
+    {
+      "id": "platform-abi-06411",
+      "since": "0.64.11",
+      "scope": [
+        "R4XStart and R4LQuery layouts",
+        "six platform group tables",
+        "Zig and C signature parity"
+      ],
+      "zig_fixture": "Generated/Conformance/Zig/ApiContractConformanceGenerated.zig",
+      "c_fixture": "Generated/Conformance/C/ApiContractConformanceGenerated.c",
+      "gate": "zig build test"
+    }
+  ]
+}
