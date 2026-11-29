@@ -1,6 +1,6 @@
 .{
     .name = .r4os_sdk,
-    .version = "0.64.246",
+    .version = "0.64.247",
     .fingerprint = 0x8e8330db02f37336,
     .minimum_zig_version = "0.16.0",
     .dependencies = .{
@@ -12,7 +12,7 @@
         // Bootstrap projection of Profiles/Components.json. The host starters map the actual
         // checkout from Settings.R4S and provide it as a local Zig fork.
         .r4os_contract = .{
-            .url = "https://github.com/R4OSDev/r4os-core/releases/download/v0.64.246/R4OS-Contract-0.64.105-source.tar.gz",
+            .url = "https://github.com/R4OSDev/r4os-core/releases/download/v0.64.247/R4OS-Contract-0.64.105-source.tar.gz",
             .hash = "r4os_contract-0.64.105-ELhbYZ5adQH0Wv7j07vVGxGlXdQT35dSAe-w1v_cSkvd",
         },
     },

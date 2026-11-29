@@ -40,7 +40,7 @@
         "API/LegacyProjection.json": "dfea92dc5967ca7594d3f1679bdce69440b01b5771826e6635e07e7e5f27bce7"
       },
       "zig_hash": "r4os_contract-0.64.105-ELhbYZ5adQH0Wv7j07vVGxGlXdQT35dSAe-w1v_cSkvd",
-      "archive_url": "https://github.com/R4OSDev/r4os-core/releases/download/v0.64.246/R4OS-Contract-0.64.105-source.tar.gz",
+      "archive_url": "https://github.com/R4OSDev/r4os-core/releases/download/v0.64.247/R4OS-Contract-0.64.105-source.tar.gz",
       "archive_format": "tar.gz",
       "tree": {
         "algorithm": "r4os-files-sha256-lf-v1",

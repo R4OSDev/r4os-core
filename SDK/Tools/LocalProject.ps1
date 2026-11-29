@@ -11,12 +11,25 @@ function Get-R4SdkOwnerBuildFile {
     if($manifest -cmatch '\.r4os_sdk\s*='){throw 'The module SDK is selected by its local SDK_ROOT. Remove the r4os_sdk package declaration.'}
     $driver=[IO.File]::ReadAllText((Join-Path $sdk 'Tools/OwnerProject/build.zig'))
     $links=[ordered]@{project=$owner;sdk=$sdk}
-    # Keep ordinary project-relative dependencies relative to the original owner.
+    # Preserve the actual parent directories of local peers. Native owner tools
+    # resolve sibling source folders relative to their own script locations.
+    $cache=[IO.Directory]::CreateDirectory([IO.Path]::GetFullPath($CacheRoot)).FullName
+    $viewLevel=Join-Path $cache 'owner'
     $manifest=[regex]::Replace($manifest,'(\.path\s*=\s*)"([^"\r\n]+)"',{
         param($match)
-        $name='local-'+$links.Count
-        $links[$name]=[IO.Path]::GetFullPath($match.Groups[2].Value.Replace('\\','/').Replace('\','/'),$owner)
-        return $match.Groups[1].Value+'"'+$name+'"'
+        $target=[IO.Path]::GetFullPath($match.Groups[2].Value.Replace('\\','/').Replace('\','/'),$owner)
+        if(![IO.Directory]::Exists($target)){throw ('Local project dependency missing: '+$target)}
+        $relative=[IO.Path]::GetRelativePath($viewLevel,$target)
+        if([IO.Path]::IsPathRooted($relative)){
+            # On a different Windows volume a relative path uses a junction
+            # to that volume, retaining the directory ancestry below its root.
+            $volume=[IO.Path]::GetPathRoot($target)
+            $name='volume-'+$links.Count
+            $links[$name]=$volume
+            $relative=Join-Path $name ([IO.Path]::GetRelativePath($volume,$target))
+        }
+        $literal=$relative.Replace('\','/').Replace('"','\"')
+        return $match.Groups[1].Value+'"'+$literal+'"'
     })
     $dependencies=[regex]::new('(\.dependencies\s*=\s*\.\{)')
     if(!$dependencies.IsMatch($manifest)){throw 'The Zig project manifest requires a dependencies table.'}
@@ -24,7 +37,6 @@ function Get-R4SdkOwnerBuildFile {
     $utf8=[Text.UTF8Encoding]::new($false)
     $key=[string]::Join([char]0,@($owner,$sdk,$manifest,$driver))
     $digest=[Convert]::ToHexString([Security.Cryptography.SHA256]::HashData($utf8.GetBytes($key))).ToLowerInvariant()
-    $cache=[IO.Directory]::CreateDirectory([IO.Path]::GetFullPath($CacheRoot)).FullName
     $view=Join-Path $cache $digest
     $entry=Join-Path $view 'build.zig'
     if([IO.File]::Exists($entry)){return $entry}
