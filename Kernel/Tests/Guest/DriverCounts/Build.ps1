@@ -2,10 +2,10 @@ param([int]$Count=129,[string]$OutputRoot='')
 $ErrorActionPreference='Stop';Set-StrictMode -Version Latest
 if($Count -lt 13){throw 'This explicit fixture must exercise the old12entry boundary.'}
 $kernel=[IO.Path]::GetFullPath((Join-Path $PSScriptRoot '../../..'))
-$workspace=[IO.Path]::GetFullPath((Join-Path $kernel '../..'))
+$workspace=[IO.Path]::GetFullPath((Join-Path $kernel '../../..'))
 if(!$OutputRoot){$OutputRoot=Join-Path $workspace 'Temp/DriverCountFixtures'}
 $OutputRoot=[IO.Path]::GetFullPath($OutputRoot)
-$sdk=Join-Path $workspace 'Repositories/SDK';$contract=Join-Path $workspace 'Repositories/Contract'
+$sdk=Join-Path $workspace 'Repositories/Core/SDK';$contract=Join-Path $workspace 'Repositories/Core/Contract'
 $zig=Join-Path $workspace ('DevKit/Toolchains/Zig/zig'+$(if($IsWindows){'.exe'}else{''}))
 [IO.Directory]::CreateDirectory($OutputRoot)|Out-Null
 $artifacts=[Collections.Generic.List[object]]::new()

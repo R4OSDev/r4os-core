@@ -5,10 +5,10 @@ pub const name = "R4DRAW";
 pub const import_query = "R4DRAW:Query2:2";
 pub const group = abi.R4LGroup.r4draw;
 pub const abi_version = @import("r4os_contract2").query_version;
-pub const contract = "Repositories/Contract/API/Groups.txt";
-pub const provider_repository = "Repositories/Kernel";
-pub const c_header = "Repositories/SDK/Shared/C/include/r4os/r4draw.h";
-pub const query_contract = "Repositories/Contract/ABI/R4LQuery.txt";
+pub const contract = "Repositories/Core/Contract/API/Groups.txt";
+pub const provider_repository = "Repositories/Core/Kernel";
+pub const c_header = "Repositories/Core/SDK/Shared/C/include/r4os/r4draw.h";
+pub const query_contract = "Repositories/Core/Contract/ABI/R4LQuery.txt";
 
 pub const Context = struct {
     base: program.Context,
@@ -458,6 +458,6 @@ test "r4draw exposes project and present ABI metadata" {
     try std.testing.expectEqual(abi.r4xstart_r4draw_magic, header.magic);
     try std.testing.expectEqual(@as(u32, @sizeOf(@import("r4os_contract2").R4XStartR4Draw2)), header.size);
     try std.testing.expectEqual(abi.remote_frame_format_xrgb32, (abi.RemoteFrameInfo{}).format);
-    try std.testing.expectEqualStrings("Repositories/Kernel", provider_repository);
-    try std.testing.expectEqualStrings("Repositories/SDK/Shared/C/include/r4os/r4draw.h", c_header);
+    try std.testing.expectEqualStrings("Repositories/Core/Kernel", provider_repository);
+    try std.testing.expectEqualStrings("Repositories/Core/SDK/Shared/C/include/r4os/r4draw.h", c_header);
 }

@@ -1,10 +1,10 @@
 param([string]$OutputRoot='', [ValidateSet('All','Catalog','Selection')][string]$Suite='All')
 $ErrorActionPreference='Stop';Set-StrictMode -Version Latest
 $kernel=[IO.Path]::GetFullPath((Join-Path $PSScriptRoot '../../..'))
-$workspace=[IO.Path]::GetFullPath((Join-Path $kernel '../..'))
+$workspace=[IO.Path]::GetFullPath((Join-Path $kernel '../../..'))
 if(!$OutputRoot){$OutputRoot=Join-Path $workspace 'Temp/AudioCatalogFixtures'}
 $OutputRoot=[IO.Path]::GetFullPath($OutputRoot,$workspace)
-$sdk=Join-Path $workspace 'Repositories/SDK'
+$sdk=Join-Path $workspace 'Repositories/Core/SDK'
 $zig=Join-Path $workspace ('DevKit/Toolchains/Zig/zig'+$(if($IsWindows){'.exe'}else{''}))
 Push-Location $sdk
 try {
@@ -20,7 +20,7 @@ try {
    $shared=if($part.StartsWith('selection/')){'selection/shared.zig'}else{'shared.zig'}
    Copy-Item (Join-Path $PSScriptRoot $shared) (Join-Path $project 'src/shared.zig')
   }
-  & $zig build --build-file (Join-Path $sdk 'Tools/ManifestProject/build.zig') ('--fork='+(Join-Path $workspace 'Repositories/Contract')) ('-Dproject-root='+$project) --cache-dir (Join-Path $OutputRoot 'Cache') --prefix (Join-Path $OutputRoot ('Artifacts/'+$part)) -j2 --summary all
+  & $zig build --build-file (Join-Path $sdk 'Tools/ManifestProject/build.zig') ('--fork='+(Join-Path $workspace 'Repositories/Core/Contract')) ('-Dproject-root='+$project) --cache-dir (Join-Path $OutputRoot 'Cache') --prefix (Join-Path $OutputRoot ('Artifacts/'+$part)) -j2 --summary all
   if($LASTEXITCODE -ne 0){throw ('Audio catalog fixture build failed: '+$part)}
  }
 } finally {Pop-Location}

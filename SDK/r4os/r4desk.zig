@@ -5,10 +5,10 @@ pub const name = "R4DESK";
 pub const import_query = "R4DESK:Query2:2";
 pub const group = abi.R4LGroup.r4desk;
 pub const abi_version = @import("r4os_contract2").query_version;
-pub const contract = "Repositories/Contract/API/Groups.txt";
-pub const provider_repository = "Repositories/Kernel";
-pub const c_header = "Repositories/SDK/Shared/C/include/r4os/r4desk.h";
-pub const query_contract = "Repositories/Contract/ABI/R4LQuery.txt";
+pub const contract = "Repositories/Core/Contract/API/Groups.txt";
+pub const provider_repository = "Repositories/Core/Kernel";
+pub const c_header = "Repositories/Core/SDK/Shared/C/include/r4os/r4desk.h";
+pub const query_contract = "Repositories/Core/Contract/ABI/R4LQuery.txt";
 
 pub const Context = struct {
     base: program.Context,
@@ -339,6 +339,6 @@ test "r4desk exposes project and remote ABI metadata" {
     try std.testing.expectEqual(@as(u32, @sizeOf(@import("r4os_contract2").R4XStartR4Desk2)), header.size);
     try std.testing.expectEqual(abi.remote_frame_version, (abi.RemoteFrameInfo{}).version);
     try std.testing.expectEqual(abi.remote_input_version, (abi.RemoteInputEvent{}).version);
-    try std.testing.expectEqualStrings("Repositories/Kernel", provider_repository);
-    try std.testing.expectEqualStrings("Repositories/SDK/Shared/C/include/r4os/r4desk.h", c_header);
+    try std.testing.expectEqualStrings("Repositories/Core/Kernel", provider_repository);
+    try std.testing.expectEqualStrings("Repositories/Core/SDK/Shared/C/include/r4os/r4desk.h", c_header);
 }

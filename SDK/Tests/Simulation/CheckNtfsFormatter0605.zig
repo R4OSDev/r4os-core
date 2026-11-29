@@ -4,8 +4,8 @@
 //
 // Usage:
 //   zig run --dep ntfs_mkfs -Mroot=CheckNtfsFormatter0605.zig \
-//       --dep ntfs_format -Mntfs_mkfs=Repositories/SDK/r4os/ntfs_mkfs.zig \
-//       -Mntfs_format=Repositories/SDK/r4os/ntfs_format.zig \
+//       --dep ntfs_format -Mntfs_mkfs=Repositories/Core/SDK/r4os/ntfs_mkfs.zig \
+//       -Mntfs_format=Repositories/Core/SDK/r4os/ntfs_format.zig \
 //       -- <meta-dir> <output-image>
 
 const std = @import("std");

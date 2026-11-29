@@ -1,18 +1,18 @@
 .{
     .name = .r4os_sdk,
-    .version = "0.64.247",
+    .version = "0.64.248",
     .fingerprint = 0x8e8330db02f37336,
     .minimum_zig_version = "0.16.0",
     .dependencies = .{
         .r4os_libraries = .{
-            .url = "https://github.com/R4OSDev/r4os-libraries/archive/7ae9d945c857ab5ea09a5557b13da16d8225d234.tar.gz",
-            .hash = "r4os_libraries-0.64.78-dH4fNX3KewObs7b21MDta_6Xi-AJT7Yp2PqErDj6mcEc",
+            .url = "https://github.com/R4OSDev/r4os-libraries/archive/d433f03fc0b1e4841a558f6899c5169b5ce84869.tar.gz",
+            .hash = "r4os_libraries-0.64.79-dH4fNfnMewP3YpI_qd6cWl-al4pGVOR6vTAtPlzwkpfX",
             .lazy = true,
         },
         // Bootstrap projection of Profiles/Components.json. The host starters map the actual
         // checkout from Settings.R4S and provide it as a local Zig fork.
         .r4os_contract = .{
-            .url = "https://github.com/R4OSDev/r4os-core/releases/download/v0.64.247/R4OS-Contract-0.64.105-source.tar.gz",
+            .url = "https://github.com/R4OSDev/r4os-core/releases/download/v0.64.248/R4OS-Contract-0.64.105-source.tar.gz",
             .hash = "r4os_contract-0.64.105-ELhbYZ5adQH0Wv7j07vVGxGlXdQT35dSAe-w1v_cSkvd",
         },
     },

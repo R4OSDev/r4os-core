@@ -1,7 +1,7 @@
 param([string]$FontArtifacts='')
 $ErrorActionPreference='Stop'
 Set-StrictMode -Version Latest
-$workspace=[IO.Path]::GetFullPath((Join-Path $PSScriptRoot '../../..'))
+$workspace=[IO.Path]::GetFullPath((Join-Path $PSScriptRoot '../../../..'))
 $kernel=[IO.Path]::GetFullPath((Join-Path $PSScriptRoot '..'))
 if(!$FontArtifacts){$FontArtifacts=Join-Path $workspace 'Artifacts/Distribution/HostTools/share/r4os/fonts'}
 $FontArtifacts=[IO.Path]::GetFullPath($FontArtifacts,$workspace)

@@ -1,12 +1,12 @@
 param()
 $ErrorActionPreference='Stop'
 Set-StrictMode -Version Latest
-$workspace=[IO.Path]::GetFullPath((Join-Path $PSScriptRoot '../../..'))
+$workspace=[IO.Path]::GetFullPath((Join-Path $PSScriptRoot '../../../..'))
 $kernel=[IO.Path]::GetFullPath((Join-Path $PSScriptRoot '..'))
 $evidence=Join-Path $workspace ('Temp/KernelFilenameTests/'+[guid]::NewGuid().ToString())
 [void][IO.Directory]::CreateDirectory($evidence)
 $executable=Join-Path $evidence $(if($IsWindows){'filename-tests.exe'}else{'filename-tests'})
-$starter=Join-Path $workspace 'Repositories/SDK/Tools/Rust.ps1'
+$starter=Join-Path $workspace 'Repositories/Core/SDK/Tools/Rust.ps1'
 $rustArguments=@('--root',(Join-Path $workspace 'DevKit'))
 $target=Join-Path $evidence 'text-core'
 & $starter @rustArguments cargo build --manifest-path (Join-Path $workspace 'Repositories/Libraries/R4STD/Rust/Cargo.toml') --target-dir $target

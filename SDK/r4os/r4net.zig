@@ -5,10 +5,10 @@ pub const name = "R4NET";
 pub const import_query = "R4NET:Query2:2";
 pub const group = abi.R4LGroup.r4net;
 pub const abi_version = @import("r4os_contract2").query_version;
-pub const contract = "Repositories/Contract/API/Groups.txt";
-pub const provider_repository = "Repositories/Kernel";
-pub const c_header = "Repositories/SDK/Shared/C/include/r4os/r4net.h";
-pub const query_contract = "Repositories/Contract/ABI/R4LQuery.txt";
+pub const contract = "Repositories/Core/Contract/API/Groups.txt";
+pub const provider_repository = "Repositories/Core/Kernel";
+pub const c_header = "Repositories/Core/SDK/Shared/C/include/r4os/r4net.h";
+pub const query_contract = "Repositories/Core/Contract/ABI/R4LQuery.txt";
 pub const ResolverOptions = program.ResolverOptions;
 pub const ResolverResult = program.ResolverResult;
 pub const NetSocketService = program.NetSocketService;
@@ -675,6 +675,6 @@ test "r4net exposes project and ABI metadata" {
     try std.testing.expectEqualStrings("R4NET:Query2:2", import_query);
     try std.testing.expectEqual(@as(u32, 4), @intFromEnum(group));
     try std.testing.expectEqual(@as(u32, 2), abi_version);
-    try std.testing.expectEqualStrings("Repositories/Kernel", provider_repository);
-    try std.testing.expectEqualStrings("Repositories/SDK/Shared/C/include/r4os/r4net.h", c_header);
+    try std.testing.expectEqualStrings("Repositories/Core/Kernel", provider_repository);
+    try std.testing.expectEqualStrings("Repositories/Core/SDK/Shared/C/include/r4os/r4net.h", c_header);
 }

@@ -25,7 +25,7 @@ if(($manifestExists -and [IO.File]::ReadAllText($manifest) -match '(?m)^LANGUAGE
     if($NoDefaultFeatures){$arguments.NoDefaultFeatures=$true}
     if($BuildArguments.Count){throw 'Rust uses explicit Cargo feature/dependency parameters, not Zig build arguments.'}
     & (Join-Path $PSScriptRoot 'Build-RustModule.ps1') @arguments
-    exit $LASTEXITCODE
+    return
 }
 if(!$OutputRoot){$OutputRoot=Join-Path $ProjectRoot 'build'};$OutputRoot=[IO.Path]::GetFullPath($OutputRoot)
 $comparison=if($IsWindows){[StringComparison]::OrdinalIgnoreCase}else{[StringComparison]::Ordinal}
