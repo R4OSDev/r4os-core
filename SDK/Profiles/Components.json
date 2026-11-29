@@ -40,7 +40,7 @@
         "API/LegacyProjection.json": "dfea92dc5967ca7594d3f1679bdce69440b01b5771826e6635e07e7e5f27bce7"
       },
       "zig_hash": "r4os_contract-0.64.105-ELhbYZ5adQH0Wv7j07vVGxGlXdQT35dSAe-w1v_cSkvd",
-      "archive_url": "https://github.com/R4OSDev/r4os-core/releases/download/v0.64.248/R4OS-Contract-0.64.105-source.tar.gz",
+      "archive_url": "https://github.com/R4OSDev/r4os-core/releases/download/v0.64.249/R4OS-Contract-0.64.105-source.tar.gz",
       "archive_format": "tar.gz",
       "tree": {
         "algorithm": "r4os-files-sha256-lf-v1",
@@ -144,15 +144,15 @@
     },
     "libraries": {
       "repository": "https://github.com/R4OSDev/r4os-libraries.git",
-      "commit": "d433f03fc0b1e4841a558f6899c5169b5ce84869",
-      "version": "0.64.79",
+      "commit": "f5ca612390e3ddfd2978d8f31c8ebbcff8f5bf49",
+      "version": "0.64.80",
       "files": {
         "build.zig.zon": "f2a26462ea160b77b8392a279034a1644d277c38675b7da1e662bfa57ab655e3",
         "Shared/Rust/Cargo.toml": "431c38bac8b28467b0dad7842d1626397bb061eeb94f54f604276dc81036aec4"
       },
       "tree": {
         "algorithm": "r4os-files-sha256-lf-v1",
-        "sha256": "9b0eebf34798a89dd2f30fa59221df0d76769b846020111f8d0b2e66e5537963",
+        "sha256": "852bdd561797cdab54fecbc13ceacaf35a6f486201e8ebcbe0c2509358f0934e",
         "files": [
           ".gitattributes",
           ".gitignore",
@@ -2611,8 +2611,8 @@
           "consumer_oracles.zig"
         ]
       },
-      "zig_hash": "r4os_libraries-0.64.79-dH4fNfnMewP3YpI_qd6cWl-al4pGVOR6vTAtPlzwkpfX",
-      "archive_url": "https://github.com/R4OSDev/r4os-libraries/archive/d433f03fc0b1e4841a558f6899c5169b5ce84869.tar.gz",
+      "zig_hash": "r4os_libraries-0.64.80-dH4fNW-_ewMD2WRqMNee2r9YFQa0gfyjH4pg0_Z3SQ4z",
+      "archive_url": "https://github.com/R4OSDev/r4os-libraries/archive/f5ca612390e3ddfd2978d8f31c8ebbcff8f5bf49.tar.gz",
       "archive_format": "tar.gz"
     },
     "recovery-contract": {
